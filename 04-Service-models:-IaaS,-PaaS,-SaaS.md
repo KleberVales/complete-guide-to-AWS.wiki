@@ -104,6 +104,38 @@ Platform as a Service (PaaS) provides a platform allowing customers to develop, 
 
 # Software as a Service (SaaS)
 
+Software as a Service (SaaS) delivers software applications over the internet on a subscription basis. Users access the software through a web browser without worrying about installation, maintenance, or infrastructure.
+
+**What the user manages:**
+
+- Application configuration
+
+- User data
+
+- User access management
+
+**What the provider manages:**
+
+- Everything else: application, data, runtime, middleware, OS, virtualization, servers, storage, networking, and data centers
+
+**Key Characteristics:**
+
+- Accessibility: Accessible from any device with internet connectivity.
+
+- Automatic updates: Provider handles all updates and patches.
+
+- Multi-tenancy: Single application instance serves multiple customers.
+
+**Use Cases:*
+
+- Email and collaboration tools
+
+- Customer relationship management (CRM)
+
+- Enterprise resource planning (ERP)
+
+- Document management and storage
+
 # Responsibility Comparison Table (essencial para prova)
 
 Layer | IaaS | PaaS | SaaS
