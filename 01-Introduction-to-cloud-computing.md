@@ -39,3 +39,17 @@ According to the National Institute of Standards and Technology (NIST), cloud co
 
 
 # Benefits of Cloud Computing
+
+Benefit | Description | AWS Example
+-- | -- | --
+Cost Savings | Eliminates upfront capital expenses; pay only for what you use. | AWS Pricing Models: On-Demand, Reserved Instances, Savings Plans.
+Scalability & Elasticity | Automatically scale resources up or down based on demand. | AWS Auto Scaling, Elastic Load Balancing.
+Agility & Speed | Rapidly deploy applications and services globally. | AWS CloudFormation, AWS CLI, SDKs.
+Global Reach | Deploy applications in multiple regions worldwide with low latency. | AWS Regions, Availability Zones, Edge Locations (CloudFront).
+Reliability & High Availability | Built-in redundancy and failover capabilities across data centers. | Multiple Availability Zones, Amazon RDS Multi-AZ, S3 Cross-Region Replication.
+Security | Advanced security features, compliance certifications, and shared responsibility model. | AWS IAM, AWS Shield, AWS KMS, Compliance Programs (e.g., GDPR, HIPAA).
+Focus on Core Business | Offload undifferentiated heavy lifting (e.g., infrastructure management) to AWS. | Managed Services: Amazon RDS, AWS Lambda, Amazon EKS.
+Disaster Recovery | Easily implement backup, recovery, and business continuity plans. | AWS Backup, Amazon S3 Glacier, AWS Disaster Recovery services.
+Innovation | Access to cutting-edge technologies like AI/ML, IoT, and big data analytics. | Amazon SageMaker, AWS IoT Core, Amazon QuickSight.
+Sustainability | AWS is committed to running on renewable energy and improving energy efficiency. | AWS’s goal to power operations with 100% renewable energy by 2025.
+
