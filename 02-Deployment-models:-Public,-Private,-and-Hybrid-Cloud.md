@@ -56,6 +56,20 @@ In the private cloud model, computing resources are used exclusively by a single
 
    - Security: Full control over security, ideal for sensitive data.
 
+- **AWS Example:**
+
+AWS offers AWS Outposts, which brings AWS infrastructure and services to on-premises data centers, creating a consistent hybrid experience.
+
+- **Use Cases:**
+
+   - Government agencies with strict compliance needs
+
+   - Financial institutions handling sensitive data
+
+   - Healthcare organizations (HIPAA compliance)
+
+   - Enterprises with legacy systems that cannot move to public cloud
+
 # Hybrid Cloud
 
 # Comparison Table
