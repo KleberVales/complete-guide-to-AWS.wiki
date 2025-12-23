@@ -42,6 +42,20 @@ AWS Regions and Availability Zones are public cloud infrastructure. Services lik
 
 # Private Cloud
 
+In the private cloud model, computing resources are used exclusively by a single organization. The infrastructure may be hosted on-premises or by a third-party provider, but it is not shared with other organizations.
+
+- **Key Characteristics:**
+
+   - Ownership & Management: Can be owned and managed by the organization or a dedicated provider.
+
+   - Access: Restricted to one organization.
+
+   - Cost Model: High upfront CapEx; operational costs vary.
+
+   - Scalability: Limited to the organization's own capacity.
+
+   - Security: Full control over security, ideal for sensitive data.
+
 # Hybrid Cloud
 
 # Comparison Table
