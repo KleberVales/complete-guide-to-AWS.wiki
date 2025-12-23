@@ -20,20 +20,20 @@ Security Responsibility | You are fully responsible for physical and digital sec
 
 According to the National Institute of Standards and Technology (NIST), cloud computing has five essential characteristics:
 
-On-Demand Self-Service
-Users can provision computing resources automatically without human interaction with the service provider.
+- **On-Demand Self-Service**
+    - Users can provision computing resources automatically without human interaction with the service provider.
 
-Broad Network Access
-Services are available over the network and accessed through standard mechanisms (e.g., web browsers, mobile apps, APIs).
+- **Broad Network Access**
+    - Services are available over the network and accessed through standard mechanisms (e.g., web browsers, mobile apps, APIs).
 
-Resource Pooling
-The provider’s computing resources are pooled to serve multiple customers using a multi-tenant model, with different physical and virtual resources dynamically assigned and reassigned.
+- **Resource Pooling**
+    - The provider’s computing resources are pooled to serve multiple customers using a multi-tenant model, with different physical and virtual resources dynamically assigned and reassigned.
 
-Rapid Elasticity
-Resources can be rapidly and elastically provisioned to quickly scale out and rapidly released to scale in.
+- **Rapid Elasticity**
+    - Resources can be rapidly and elastically provisioned to quickly scale out and rapidly released to scale in.
 
-Measured Service
-Cloud systems automatically control and optimize resource use by leveraging a metering capability at some level of abstraction appropriate to the type of service (e.g., storage, processing, bandwidth).
+- **Measured Service**
+    - Cloud systems automatically control and optimize resource use by leveraging a metering capability at some level of abstraction appropriate to the type of service (e.g., storage, processing, bandwidth).
 
 
 
