@@ -72,4 +72,32 @@ AWS offers AWS Outposts, which brings AWS infrastructure and services to on-prem
 
 # Hybrid Cloud
 
+Hybrid cloud combines public and private cloud models, allowing data and applications to be shared between them. This model provides greater flexibility, optimization of existing infrastructure, and the ability to leverage public cloud scalability while maintaining sensitive data on-premises.
+
+- **Key Characteristics:**
+
+   - Ownership & Management: Mix of on-premises/private and public cloud resources.
+
+   - Access: Integrated environment; seamless data and application portability.
+
+   - Cost Model: Balances CapEx and OpEx.
+
+   - Scalability: Extend on-premises capacity with public cloud.
+
+   - Security: Critical data can stay on-premises; less sensitive workloads can use public cloud.
+
+
 # Comparison Table
+
+Aspect | Public Cloud | Private Cloud | Hybrid Cloud
+-- | -- | -- | --
+Ownership | Provider | Organization or dedicated provider | Mix of both
+Tenancy | Multi-tenant | Single-tenant | Multi- and single-tenant
+Cost | OpEx (pay-as-you-go) | High CapEx, ongoing OpEx | Balanced CapEx/OpEx
+Scalability | Highly elastic | Limited to owned capacity | Extensible with public cloud
+Security | Shared responsibility | Full control by organization | Customizable based on workload
+Compliance | Provider certifications + customer responsibility | Full control for compliance | Flexibility to meet specific regulations
+Management | Managed by provider | Managed by organization/provider | Mixed management
+Use Cases | Web apps, SaaS, big data | Sensitive data, legacy systems, strict compliance | Disaster recovery, cloud bursting, migration
+AWS Services | EC2, S3, Lambda, etc. | AWS Outposts, VMware Cloud on AWS | AWS Direct Connect, Storage Gateway, Site-to-Site VPN
+
