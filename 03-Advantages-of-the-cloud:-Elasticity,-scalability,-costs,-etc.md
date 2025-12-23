@@ -48,6 +48,18 @@ Minimizes business disruption and maintains user trust through reliable service.
 
 # Cost Optimization
 
+Cloud computing introduces a shift from CapEx to OpEx, enabling organizations to pay only for what they use.
+
+- Pay-as-you-go pricing: No upfront costs; pay per hour, request, or GB.
+
+- Resource optimization: Tools to monitor and right-size underused resources.
+
+- Reserved capacity: Discounts for committing to long-term use.
+
+**Why it matters:**
+
+Reduces wasted spend and aligns IT costs directly with business activity.
+
 # Agility and Speed
 
 # Global Reach
