@@ -60,6 +60,48 @@ Infrastructure as a Service (IaaS) provides virtualized computing resources over
 
 # Platform as a Service (PaaS)
 
+Platform as a Service (PaaS) provides a platform allowing customers to develop, run, and manage applications without the complexity of building and maintaining the underlying infrastructure.
+
+**What the user manages:**
+
+- Applications
+
+- Data
+
+**What the provider manages:**
+
+- Operating systems
+
+- Runtime environments
+
+- Middleware
+
+- Servers
+
+- Storage
+
+- Networking
+
+- Data centers
+
+**Key Characteristics:**
+
+- Productivity: Developers focus on code, not infrastructure.
+
+- Integrated tools: Built-in development tools, databases, and middleware.
+
+- Automated deployment: Streamlined deployment and scaling.
+
+**Use Cases:**
+
+- Application development and testing
+
+- API development and management
+
+- Business intelligence and analytics platforms
+
+- Database management systems
+
 # Software as a Service (SaaS)
 
 # Responsibility Comparison Table (essencial para prova)
