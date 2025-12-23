@@ -16,7 +16,35 @@ Enables organizations to handle growth in users, data, or traffic without over-p
 
 # Elasticity
 
+Elasticity is the ability to dynamically scale resources automatically in response to workload changes in real time. It’s a key differentiator from traditional IT, where scaling is manual and slow.
+
+- **Auto-scaling:** Resources are added or removed automatically based on metrics like CPU usage or request count.
+
+- **Pay-per-use:** You only pay for the resources you actually consume.
+
+**Why it matters:**
+
+Eliminates the need to predict traffic spikes and prevents overpaying for idle capacity.
+
 # High Availability and Fault Tolerance
+
+- **High Availability (HA):** Ensures systems are operational and accessible with minimal downtime, often through redundancy across multiple servers or data centers.
+
+- **Fault Tolerance:** The ability of a system to continue operating properly even if some components fail.
+
+**Cloud implementations include:**
+
+- Multi-region deployments
+
+- Load balancers
+
+- Automated failover
+
+- Redundant storage
+
+**Why it matters:**
+
+Minimizes business disruption and maintains user trust through reliable service.
 
 # Cost Optimization
 
