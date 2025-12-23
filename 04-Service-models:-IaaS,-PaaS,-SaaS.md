@@ -14,6 +14,50 @@ These models form a continuum from the most user-managed (IaaS) to the most prov
 
 # Infrastructure as a Service (IaaS)
 
+Infrastructure as a Service (IaaS) provides virtualized computing resources over the internet. Users rent fundamental IT infrastructure—servers, storage, networking, and virtualization—on a pay-as-you-go basis.
+
+**What the user manages:**
+
+- Operating systems
+
+- Applications
+
+- Data
+
+- Runtime environments
+
+- Middleware
+
+**What the provider manages:**
+
+- Physical servers
+
+- Hypervisors
+
+- Storage systems
+
+- Networking infrastructure
+
+- Data centers
+
+**Key Characteristics:**
+
+- Flexibility: Users have full control over the OS and software stack.
+
+- Scalability: Easily scale infrastructure up or down.
+
+- Cost Model: Pay only for the resources consumed.
+
+**Use Cases:**
+
+- Web hosting
+
+- Development and testing environments
+
+- High-performance computing
+
+- Disaster recovery solutions
+
 # Platform as a Service (PaaS)
 
 # Software as a Service (SaaS)
