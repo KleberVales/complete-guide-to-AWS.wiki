@@ -12,6 +12,20 @@ There are three primary cloud deployment models recognized by AWS and industry s
 
 # Public Cloud
 
+In the public cloud model, computing resources are owned and operated by a third-party cloud service provider (like AWS, Azure, or Google Cloud) and delivered over the public Internet. Resources are shared among multiple organizations (multi-tenancy).
+
+- **Key Characteristics:**
+
+   - Ownership & Management: Provider-owned and managed.
+
+   - Access: Available to the general public or large industry groups.
+
+   - Cost Model: Pay-as-you-go, no upfront investment.
+
+   - Scalability: Highly scalable and elastic.
+
+   - Security: Provider ensures infrastructure security; customer is responsible for data and access security.
+
 # Private Cloud
 
 # Hybrid Cloud
