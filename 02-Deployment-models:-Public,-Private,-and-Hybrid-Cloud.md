@@ -26,6 +26,20 @@ In the public cloud model, computing resources are owned and operated by a third
 
    - Security: Provider ensures infrastructure security; customer is responsible for data and access security.
 
+- **AWS Example:**
+
+AWS Regions and Availability Zones are public cloud infrastructure. Services like Amazon EC2, S3, and Lambda are delivered via the AWS public cloud.
+
+- **Use Cases:**
+
+   - Web hosting
+
+   - Development and testing environments
+
+   - SaaS applications (e.g., Salesforce, Slack)
+
+   - Big data analytics
+
 # Private Cloud
 
 # Hybrid Cloud
