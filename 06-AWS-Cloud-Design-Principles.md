@@ -94,6 +94,35 @@ Focuses on the ability of a system to recover from infrastructure or service dis
 
 - Amazon S3 Cross-Region Replication
 
+## 4. Performance Efficiency
+
+Focuses on using computing resources efficiently to meet system requirements and maintaining that efficiency as demand changes and technologies evolve.
+
+**Key Design Principles:**
+
+- Democratize advanced technologies
+
+- Go global in minutes
+
+- Use serverless architectures
+
+- Experiment more often
+
+- Consider mechanical sympathy
+
+**AWS Services Supporting This Pillar:**
+
+- AWS Lambda
+
+- Amazon ECS/EKS
+
+- Amazon Aurora
+
+- Amazon ElastiCache
+
+- Amazon CloudFront
+
+
 
 
 
