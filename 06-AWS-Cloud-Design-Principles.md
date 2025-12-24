@@ -122,6 +122,64 @@ Focuses on using computing resources efficiently to meet system requirements and
 
 - Amazon CloudFront
 
+## 5. Cost Optimization
+
+Focuses on avoiding unnecessary costs and achieving the lowest possible price point for the required business outcome.
+
+**Key Design Principles:**
+
+- Implement cloud financial management
+
+- Adopt a consumption model
+
+- Measure overall efficiency
+
+- Stop spending money on undifferentiated heavy lifting
+
+- Analyze and attribute expenditure
+
+**AWS Services Supporting This Pillar:**
+
+- AWS Cost Explorer
+
+- AWS Budgets
+
+- AWS Trusted Advisor
+
+- AWS Compute Optimizer
+
+- Reserved Instances & Savings Plans
+
+## 6. Sustainability
+
+Focuses on minimizing the environmental impacts of running cloud workloads by maximizing energy efficiency and reducing resource consumption.
+
+**Key Design Principles:**
+
+- Understand your impact
+
+- Establish sustainability goals
+
+- Maximize utilization
+
+- Anticipate and adopt new, more efficient hardware and software offerings
+
+- Use managed services
+
+- Reduce the downstream impact of your cloud workloads
+
+**AWS Services Supporting This Pillar:**
+
+- AWS Graviton processors
+
+- Amazon S3 Intelligent-Tiering
+
+- AWS Lambda (serverless)
+
+- AWS Fargate
+
+- AWS Auto Scaling
+
 
 
 
