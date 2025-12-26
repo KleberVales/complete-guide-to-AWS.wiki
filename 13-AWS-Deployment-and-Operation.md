@@ -98,7 +98,7 @@ Shell baseado em navegador, já autenticado com suas credenciais. Permite rodar 
 
 Os principais modelos de implantação na nuvem são: nuvem pública, nuvem privada, nuvem híbrida, nuvem comunitária e, mais recentemente, multi-nuvem. Cada modelo define quem gerencia a infraestrutura, como os recursos são acessados e qual nível de controle e segurança é oferecido.
 
-- **Nuvem pública:**
+**Nuvem pública:**
  
 Infraestrutura compartilhada entre vários clientes, oferecida por provedores como AWS, Azure ou Google Cloud.
 
