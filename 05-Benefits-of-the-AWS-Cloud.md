@@ -22,3 +22,28 @@ A proposta de valor da AWS é oferecer infraestrutura de nuvem segura, escaláve
 - Distribuição em múltiplas Zonas de Disponibilidade dentro de cada região.
 
 - Se uma zona falhar, outra assume automaticamente.
+
+**Escalabilidade elástica:**
+
+- Capacidade de aumentar ou reduzir recursos conforme a demanda, sem interrupções.
+
+- Conformidade e soberania de dados:
+
+- Regiões específicas atendem requisitos legais locais (ex.: manter dados na União Europeia ou no Brasil).
+
+**Segurança distribuída:**
+
+Proteção contra ataques DDoS e ameaças globais nos Locais da Borda, antes de chegarem ao backend.
+
+📊 Comparação prática
+
+Benefício | Impacto direto | Exemplo de uso
+-- | -- | --
+Velocidade de implantação | Lançar serviços em minutos | Startup lançando app global
+Alcance global | Usuários atendidos em qualquer país | E-commerce internacional
+Alta disponibilidade | Continuidade mesmo em falhas | Banco digital 24/7
+Escalabilidade | Ajuste automático de capacidade | Streaming em grandes eventos
+Conformidade | Atender leis locais | Dados médicos na UE
+Segurança distribuída | Defesa contra ataques | Sites de notícias globais
+
+
