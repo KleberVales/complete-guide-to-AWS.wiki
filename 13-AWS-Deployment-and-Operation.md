@@ -27,6 +27,18 @@ Ferramenta de linha de comando que interage com as APIs da AWS. Boa para automa�
 - SDKs e APIs:  
 Programadores podem usar bibliotecas oficiais (Python boto3, Java, Node.js  etc.) para criar e gerenciar recursos diretamente em aplicações.
 
+- AWS CloudFormation:  
+Infraestrutura como código (IaC). Permite definir toda a arquitetura em arquivos YAML/JSON e provisionar ambientes completos de forma repetível e escalável.
+
+- Terraform (ferramenta de terceiros):  
+Muito usado em multi-cloud. Também segue o conceito de IaC, com sintaxe declarativa para criar e gerenciar recursos AWS e de outros provedores.
+
+- AWS Service Catalog:  
+Permite que administradores criem catálogos de recursos pré-aprovados para que equipes façam autoatendimento com governança e segurança.
+
+- Auto Scaling:  
+Provisionamento dinâmico de instâncias EC2 conforme demanda. Garante elasticidade e otimização de custos.
+
 
 
 **⚙️ Operação na AWS**
