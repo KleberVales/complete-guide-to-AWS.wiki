@@ -188,6 +188,12 @@ Na prática de gestão de TI e nuvem (como na AWS), decidir entre operações ú
 
    - Operações únicas podem ser mais baratas no curto prazo, mas caras se repetidas várias vezes.
 
+⚙️ Exemplos práticos na AWS
+
+- Operação única: Criar manualmente um bucket S3 para um projeto piloto.
+
+- Processo repetível: Provisionar ambientes completos (EC2, RDS, IAM) via CloudFormation ou Terraform para cada novo cliente.
+
 
 
 
