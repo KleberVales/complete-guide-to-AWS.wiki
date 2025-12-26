@@ -1,191 +1,48 @@
-# What is the AWS Well-Architected Framework?
+# Princípios de design da AWS
 
-The AWS Well-Architected Framework is a set of best practices and guidelines provided by AWS to help customers design and operate reliable, secure, efficient, and cost-effective systems in the cloud. It consists of six pillars, each addressing key areas of cloud architecture.
+Os princípios de design da AWS são diretrizes recomendadas pelo AWS Well-Architected Framework para ajudar arquitetos e engenheiros a projetar sistemas na nuvem que sejam seguros, resilientes, eficientes e sustentáveis.
 
-# The Six Pillars of the Well-Architected Framework
+# AWS Well-Architected Framework
 
-## 1. Operational Excellence
+O AWS Well-Architected Framework é um conjunto de princípios, boas práticas e perguntas orientadoras criado pela Amazon Web Services para ajudar arquitetos e engenheiros de nuvem a projetar sistemas que sejam seguros, resilientes, eficientes e econômicos.
 
-Focuses on running and monitoring systems to deliver business value and continually improving processes and procedures.
+**🌐 Objetivo**
 
-**Key Design Principles:**
+- Fornecer uma estrutura de referência para avaliar e melhorar arquiteturas na nuvem.
 
-- Perform operations as code
+- Ajudar empresas a identificar riscos e aplicar melhores práticas.
 
-- Make frequent, small, reversible changes
+- Garantir que workloads estejam alinhados com objetivos de negócio e requisitos técnicos.
 
-- Refine operations procedures frequently
+**⚙️ Os 6 pilares do Well-Architected Framework**
 
-- Anticipate failure
+- Excelência operacional:  
+Foco em executar e monitorar sistemas de forma eficaz, com automação e melhoria contínua.
 
-- Learn from all operational events
+- Segurança:  
+Proteção de dados, sistemas e ativos por meio de controles de identidade, detecção de ameaças e automação de segurança.
 
-**AWS Services Supporting This Pillar:**
+- Confiabilidade:  
+Capacidade de o sistema se recuperar de falhas e atender consistentemente às necessidades dos usuários.
 
-- AWS CloudFormation
+- Eficiência de desempenho:  
+Uso eficiente de recursos de computação e otimização de desempenho conforme a demanda.
 
-- AWS CloudTrail
+- Otimização de custos:  
+Evitar gastos desnecessários e maximizar o valor investido em nuvem.
 
-- Amazon CloudWatch
+- Sustentabilidade:  
+Minimizar impacto ambiental, reduzir recursos ociosos e adotar práticas de eficiência energética.
 
-- AWS Config
+**📊 Benefícios de aplicar o Framework**
 
-- AWS Systems Manager
-
-## 2. Security
-
-Focuses on protecting information and systems while delivering business value through risk assessments and mitigation strategies.
-
-**Key Design Principles:**
-
-- Implement a strong identity foundation
-
-- Enable traceability
-
-- Apply security at all layers
-
-- Automate security best practices
-
-- Protect data in transit and at rest
-
-- Keep people away from data
-
-- Prepare for security events
-
-**AWS Services Supporting This Pillar:**
-
-- AWS IAM
-
-- AWS KMS
-
-- AWS Shield
-
-- Amazon GuardDuty
-
-- AWS Security Hub
-
-- AWS WAF
-
-## 3. Reliability
-
-Focuses on the ability of a system to recover from infrastructure or service disruptions and dynamically acquire computing resources to meet demand.
-
-**Key Design Principles:**
-
-- Automatically recover from failure
-
-- Test recovery procedures
-
-- Scale horizontally to increase aggregate system availability
-
-- Stop guessing capacity
-
-- Manage change in automation
-
-**AWS Services Supporting This Pillar:**
-
-- Auto Scaling
-
-- Amazon Route 53
-
-- Amazon RDS Multi-AZ
-
-- AWS Backup
-
-- Amazon S3 Cross-Region Replication
-
-## 4. Performance Efficiency
-
-Focuses on using computing resources efficiently to meet system requirements and maintaining that efficiency as demand changes and technologies evolve.
-
-**Key Design Principles:**
-
-- Democratize advanced technologies
-
-- Go global in minutes
-
-- Use serverless architectures
-
-- Experiment more often
-
-- Consider mechanical sympathy
-
-**AWS Services Supporting This Pillar:**
-
-- AWS Lambda
-
-- Amazon ECS/EKS
-
-- Amazon Aurora
-
-- Amazon ElastiCache
-
-- Amazon CloudFront
-
-## 5. Cost Optimization
-
-Focuses on avoiding unnecessary costs and achieving the lowest possible price point for the required business outcome.
-
-**Key Design Principles:**
-
-- Implement cloud financial management
-
-- Adopt a consumption model
-
-- Measure overall efficiency
-
-- Stop spending money on undifferentiated heavy lifting
-
-- Analyze and attribute expenditure
-
-**AWS Services Supporting This Pillar:**
-
-- AWS Cost Explorer
-
-- AWS Budgets
-
-- AWS Trusted Advisor
-
-- AWS Compute Optimizer
-
-- Reserved Instances & Savings Plans
-
-## 6. Sustainability
-
-Focuses on minimizing the environmental impacts of running cloud workloads by maximizing energy efficiency and reducing resource consumption.
-
-**Key Design Principles:**
-
-- Understand your impact
-
-- Establish sustainability goals
-
-- Maximize utilization
-
-- Anticipate and adopt new, more efficient hardware and software offerings
-
-- Use managed services
-
-- Reduce the downstream impact of your cloud workloads
-
-**AWS Services Supporting This Pillar:**
-
-- AWS Graviton processors
-
-- Amazon S3 Intelligent-Tiering
-
-- AWS Lambda (serverless)
-
-- AWS Fargate
-
-- AWS Auto Scaling
-
-
-
-
-
-
-
+Benefício | Impacto direto
+-- | --
+Identificação de riscos | Descobrir pontos fracos na arquitetura
+Melhoria contínua | Ajustar workloads com base em boas práticas
+Alinhamento estratégico | Garantir que TI suporte objetivos de negócio
+Eficiência operacional | Reduzir custos e aumentar desempenho
+Resiliência | Garantir alta disponibilidade e recuperação rápida
 
 
 
