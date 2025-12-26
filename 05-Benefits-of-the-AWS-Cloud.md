@@ -33,7 +33,7 @@ A proposta de valor da AWS é oferecer infraestrutura de nuvem segura, escaláve
 
 **Segurança distribuída:**
 
-Proteção contra ataques DDoS e ameaças globais nos Locais da Borda, antes de chegarem ao backend.
+- Proteção contra ataques DDoS e ameaças globais nos Locais da Borda, antes de chegarem ao backend.
 
 **📊 Comparação prática**
 
