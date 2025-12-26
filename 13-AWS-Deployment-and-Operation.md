@@ -65,4 +65,34 @@ Já operação envolve monitorar, gerenciar e manter esses recursos em funcionam
 
 # Maneiras de acessar os serviços da AWS
 
+Você pode acessar os serviços da AWS de quatro maneiras principais: pelo Console de Gerenciamento (web), pela AWS CLI (linha de comando), por SDKs/APIs em linguagens de programação e pelo AWS CloudShell.
+
+**🌐 Maneiras de acessar a AWS**
+
+- Console de Gerenciamento da AWS:  
+Interface web gráfica, acessada pelo navegador. Ideal para iniciantes e para gerenciar recursos de forma visual.
+
+- AWS CLI (Command Line Interface):  
+Ferramenta de linha de comando que permite executar operações em serviços AWS e automatizar tarefas com scripts.
+
+- SDKs (Software Development Kits):  
+Bibliotecas para linguagens como Python (boto3), Java, JavaScript etc. Facilitam a integração de serviços AWS em aplicações.
+
+- APIs da AWS:  
+Chamadas diretas às APIs dos serviços, oferecendo flexibilidade máxima para desenvolvedores avançados.
+
+- AWS CloudShell:  
+Shell baseado em navegador, já autenticado com suas credenciais. Permite rodar comandos sem sair do console.
+
+⚠️ Pontos de atenção
+
+- O Console é ótimo para aprender, mas não escala bem em ambientes grandes.
+
+- A CLI e os SDKs são recomendados para automação e integração contínua.
+
+- O CloudShell é prático, mas limitado em comparação com a CLI instalada localmente.
+
+- O acesso deve sempre ser protegido com IAM e autenticação multifator (MFA).
+
+
 
