@@ -35,7 +35,7 @@ A proposta de valor da AWS é oferecer infraestrutura de nuvem segura, escaláve
 
 Proteção contra ataques DDoS e ameaças globais nos Locais da Borda, antes de chegarem ao backend.
 
-📊 Comparação prática
+**📊 Comparação prática**
 
 Benefício | Impacto direto | Exemplo de uso
 -- | -- | --
