@@ -154,5 +154,42 @@ Uso de múltiplos provedores de nuvem ao mesmo tempo (ex.: AWS + Azure + Google 
 
 # Operações únicas ou processos repetíveis
 
+Na prática de gestão de TI e nuvem (como na AWS), decidir entre operações únicas e processos repetíveis depende de avaliar requisitos técnicos, de negócio e de governança.
+
+**🔍 Critérios para avaliação**
+
+- Frequência da atividade
+
+   - Se a tarefa ocorre uma vez ou raramente (ex.: migração inicial de dados), pode ser operação única.
+
+   - Se ocorre regularmente (ex.: criação de instâncias para novos projetos), deve virar processo repetível.
+
+- Complexidade e risco
+
+   - Operações complexas ou críticas (ex.: configuração de segurança) devem ser padronizadas em processos repetíveis para reduzir erros.
+
+   - Atividades simples e pontuais podem ser únicas.
+
+- Escalabilidade
+
+   - Se a organização precisa crescer rápido, processos repetíveis (IaC, automação) são essenciais.
+
+   - Operações únicas não escalam bem.
+
+- Governança e conformidade
+
+   - Requisitos regulatórios (ex.: LGPD, HIPAA) exigem consistência → processos repetíveis.
+
+   - Se não há exigência formal, operações únicas podem ser aceitáveis.
+
+- Custo e tempo
+
+   - Processos repetíveis reduzem custo operacional a longo prazo.
+
+   - Operações únicas podem ser mais baratas no curto prazo, mas caras se repetidas várias vezes.
+
+
+
+
 
 
