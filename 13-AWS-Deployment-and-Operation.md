@@ -106,5 +106,37 @@ Infraestrutura compartilhada entre vários clientes, oferecida por provedores co
 
    - Desvantagem: Menor controle e personalização.
 
+**Nuvem privada:**
+  
+Infraestrutura dedicada a uma única organização, podendo ser hospedada internamente ou por terceiros.
+
+   - Vantagem: Maior segurança e controle.
+
+   - Desvantagem: Custo mais alto e menor elasticidade.
+
+**Nuvem híbrida:**
+  
+Combina nuvem pública e privada, permitindo mover cargas de trabalho entre elas.
+
+   - Vantagem: Flexibilidade e otimização de custos.
+
+   - Desvantagem: Complexidade de gerenciamento.
+
+**Nuvem comunitária:**
+  
+Compartilhada por várias organizações com interesses comuns (ex.: órgãos governamentais ou instituições de pesquisa).
+
+   - Vantagem: Colaboração e custos divididos.
+
+   - Desvantagem: Menor flexibilidade que a nuvem pública.
+
+**Multi-nuvem:**
+  
+Uso de múltiplos provedores de nuvem ao mesmo tempo (ex.: AWS + Azure + Google Cloud).
+
+   - Vantagem: Evita dependência de um único fornecedor (vendor lock-in).
+
+   - Desvantagem: Maior complexidade técnica e de integração.
+
 
 
