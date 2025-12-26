@@ -98,6 +98,20 @@ Shell baseado em navegador, já autenticado com suas credenciais. Permite rodar 
 
 Os principais modelos de implantação na nuvem são: nuvem pública, nuvem privada, nuvem híbrida, nuvem comunitária e, mais recentemente, multi-nuvem. Cada modelo define quem gerencia a infraestrutura, como os recursos são acessados e qual nível de controle e segurança é oferecido.
 
+**On-Premises (local)**
+
+Além dos modelos de implantação em nuvem (pública, privada, híbrida, comunitária e multi-nuvem), também existe o modelo on-premises, que é importante para entender o cenário completo.
+
+- Definição: Toda a infraestrutura de TI (servidores, armazenamento, rede) é instalada e mantida dentro da própria organização, geralmente em data centers próprios.
+
+- Controle: Máximo, já que a empresa gerencia hardware, software, segurança e atualizações.
+
+- Custos: Elevados, pois exigem investimento inicial em equipamentos, manutenção contínua e equipe especializada.
+
+- Escalabilidade: Limitada; aumentar capacidade demanda compra de novos equipamentos e tempo de instalação.
+
+- Exemplo de uso: Bancos, órgãos governamentais ou empresas com requisitos regulatórios muito rígidos que não permitem uso de nuvem pública.
+
 **Nuvem pública:**
  
 Infraestrutura compartilhada entre vários clientes, oferecida por provedores como AWS, Azure ou Google Cloud.
