@@ -27,3 +27,13 @@ A infraestrutura global da AWS é composta por Regiões, Zonas de Disponibilidad
 - Características: Servidores próximos dos usuários finais para entregar conteúdo com latência mínima.
 
 - Uso: Streaming de vídeo, distribuição de sites e aplicações globais que precisam ser rápidas em qualquer lugar.
+
+**📊 Comparação rápida**
+
+Elemento | Localização | Função principal | Exemplo de uso
+-- | -- | -- | --
+Regiões | Áreas geográficas (ex.: São Paulo, Virgínia) | Hospedar workloads | Escolher onde rodar sua aplicação
+Zonas de Disponibilidade | Data centers dentro da região | Alta disponibilidade | Replicar instâncias EC2
+Locais da Borda | Pontos de presença globais | Baixa latência | Distribuição de conteúdo via CloudFront
+
+
