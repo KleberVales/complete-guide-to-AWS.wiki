@@ -94,5 +94,17 @@ Shell baseado em navegador, já autenticado com suas credenciais. Permite rodar 
 
 - O acesso deve sempre ser protegido com IAM e autenticação multifator (MFA).
 
+# 🌐 Tipos de modelos de implantação na nuvem
+
+Os principais modelos de implantação na nuvem são: nuvem pública, nuvem privada, nuvem híbrida, nuvem comunitária e, mais recentemente, multi-nuvem. Cada modelo define quem gerencia a infraestrutura, como os recursos são acessados e qual nível de controle e segurança é oferecido.
+
+- **Nuvem pública:**
+ 
+Infraestrutura compartilhada entre vários clientes, oferecida por provedores como AWS, Azure ou Google Cloud.
+
+   - Vantagem: Escalabilidade e custo reduzido.
+
+   - Desvantagem: Menor controle e personalização.
+
 
 
