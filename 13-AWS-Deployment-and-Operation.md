@@ -152,5 +152,7 @@ Uso de múltiplos provedores de nuvem ao mesmo tempo (ex.: AWS + Azure + Google 
 
    - Desvantagem: Maior complexidade técnica e de integração.
 
+# Operações únicas ou processos repetíveis
+
 
 
