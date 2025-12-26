@@ -39,7 +39,15 @@ Permite que administradores criem catálogos de recursos pré-aprovados para que
 - Auto Scaling:  
 Provisionamento dinâmico de instâncias EC2 conforme demanda. Garante elasticidade e otimização de custos.
 
+⚠️ Pontos de atenção
 
+- Console é ótimo para aprender, mas não escala bem em ambientes grandes.
+
+- IaC (CloudFormation/Terraform) é considerado melhor prática para consistência e governança.
+
+- Auto Scaling não substitui IaC, mas complementa ao ajustar capacidade dinamicamente.
+
+- Service Catalog é essencial em empresas que precisam controlar quem pode criar o quê.
 
 **⚙️ Operação na AWS**
 
@@ -54,5 +62,7 @@ Já operação envolve monitorar, gerenciar e manter esses recursos em funcionam
    - Otimização de custos: Avaliar uso de instâncias reservadas, escalonamento automático e desligamento de recursos ociosos.
 
    - Continuidade operacional: Backup, recuperação de desastres e alta disponibilidade.
+
+# Maneiras de acessar os serviços da AWS
 
 
