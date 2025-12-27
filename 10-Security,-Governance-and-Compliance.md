@@ -66,6 +66,15 @@ A segurança é gerenciada de forma centralizada, reduzindo custos operacionais 
 - Resiliência e continuidade:  
 Recursos como backup criptografado e replicação garantem recuperação rápida em caso de falhas ou desastres.
 
+**🚨 Pontos de atenção**
+
+- A segurança da nuvem é compartilhada: o provedor garante a infraestrutura, mas o cliente deve configurar corretamente permissões, criptografia e políticas.
+
+- Criptografia só é eficaz se houver gestão adequada de chaves (KMS).
+
+- Falhas de configuração (como buckets S3 públicos) continuam sendo uma das maiores causas de incidentes.
+
+
 
 
 
