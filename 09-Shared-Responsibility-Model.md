@@ -64,6 +64,26 @@ O Modelo de Responsabilidade Compartilhada da AWS divide claramente quais aspect
 
    - Configuração de serviços: definir políticas de bucket S3, roles de Lambda, etc.
 
+# Responsabilidade de acordo com o serviço usado
+
+No Modelo de Responsabilidade Compartilhada da AWS, as responsabilidades da AWS e do cliente variam conforme o tipo de serviço utilizado. Isso acontece porque alguns serviços são mais gerenciados pela AWS (como RDS e Lambda), enquanto outros dão mais controle ao cliente (como EC2).
+
+**📊 Comparação por serviço**
+
+Serviço | Responsabilidade da AWS | Responsabilidade do Cliente
+-- | -- | --
+Amazon EC2 (Infraestrutura como serviço) | - Infraestrutura física (data centers, energia, rede, hardware).- Hypervisor e isolamento entre instâncias. | - Sistema operacional convidado (patches, atualizações).- Configuração de firewall e grupos de segurança.- Aplicações e dados.- Gerenciamento de usuários e permissões (IAM).
+Amazon RDS (Banco de dados gerenciado) | - Infraestrutura física e virtual.- Instalação e manutenção do mecanismo de banco de dados (patches, backups automáticos, replicação). | - Configuração de parâmetros do banco.- Definição de usuários e permissões.- Proteção e criptografia dos dados.- Otimização de consultas e índices.
+AWS Lambda (Funções serverless) | - Infraestrutura física e virtual.- Sistema operacional e runtime da função.- Escalabilidade automática e alta disponibilidade. | - Código da função.- Configuração de permissões (IAM roles).- Gestão de dados processados.- Monitoramento e logging da aplicação.
+
+**🚀 Como as responsabilidades mudam**
+
+- EC2: O cliente tem maior responsabilidade, pois gerencia o sistema operacional e aplicações.
+
+- RDS: A AWS assume parte da responsabilidade (mecanismo do banco), mas o cliente ainda cuida dos dados e acessos.
+
+- Lambda: A AWS assume quase toda a infraestrutura, deixando para o cliente apenas o código e permissões.
+
 
 
 
