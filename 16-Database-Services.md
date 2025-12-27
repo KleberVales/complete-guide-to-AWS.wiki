@@ -172,6 +172,46 @@ Keyspaces | Colunas distribuídas | Workloads compatíveis com Cassandra
 
 - Sempre considerar requisitos de latência, escalabilidade e compatibilidade.
 
+### Bancos de dados baseados em memória na AWS
+
+Na AWS, os bancos de dados baseados em memória são usados para oferecer altíssimo desempenho e baixa latência, já que os dados ficam armazenados diretamente na memória RAM em vez de disco. O principal serviço é o Amazon ElastiCache, mas há outras opções dependendo do caso de uso.
+
+- Amazon ElastiCache
+
+   - Serviço totalmente gerenciado para cache em memória.
+
+   -  Compatível com Redis e Memcached.
+
+   - Ideal para acelerar aplicações web, reduzir carga em bancos relacionais e melhorar desempenho de leitura.
+
+   - Exemplo: armazenar sessões de usuários, rankings em tempo real, caching de resultados de consultas.
+
+- Amazon MemoryDB for Redis
+
+   - Banco de dados em memória compatível com Redis, mas com alta durabilidade e consistência.
+
+   - Mantém dados em memória com replicação e persistência em disco.
+
+   - Ideal para aplicações críticas que precisam de velocidade de Redis com confiabilidade extra.
+
+   - Exemplo: sistemas financeiros, e-commerce com carrinhos persistentes.
+
+📊 Comparação prática
+
+Serviço | Modelo | Uso adequado
+-- | -- | --
+ElastiCache (Redis/Memcached) | Cache em memória | Acelerar aplicações, reduzir consultas repetidas
+MemoryDB for Redis | Banco em memória com persistência | Workloads críticos que exigem alta durabilidade
+
+🚨 Pontos de atenção
+
+- Bancos em memória são ideais para dados temporários ou altamente acessados.
+
+- ElastiCache é ótimo para caching e performance.
+
+- MemoryDB é indicado quando você precisa de persistência e alta confiabilidade além da velocidade.
+
+- Sempre considerar custos de memória RAM, que são mais altos que armazenamento em disco.
 
 
 
