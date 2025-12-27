@@ -204,6 +204,76 @@ Usar AWS CloudTrail para registrar qualquer atividade da conta raiz.
 
    - Encerramento da conta.
 
+### Tarefas exclusivas do usuário-raiz
+
+Na AWS, existem tarefas críticas que somente o usuário-raiz da conta pode realizar. Essas ações envolvem gerenciamento da própria conta, faturamento e configurações sensíveis que não podem ser delegadas a usuários IAM.
+
+- Gerenciamento da conta:  
+Alterar informações da conta (nome, e-mail, senha do usuário-raiz e chaves de acesso).
+
+- Fechamento da conta AWS:  
+Apenas o usuário-raiz pode encerrar definitivamente a conta.
+
+- Configurações de cobrança:
+
+   - Ativar acesso do IAM ao Console de Faturamento e Custos.
+
+   - Visualizar faturas fiscais específicas (ex.: AWS Europa).
+
+- Recuperação de permissões:  
+Restaurar permissões revogadas acidentalmente para usuários IAM.
+
+- Inscrição em serviços especiais:  
+Registrar a conta na AWS GovCloud (US).
+
+- Gestão de suporte e contratos:  
+Alterar plano de suporte da AWS.\
+Aceitar contratos específicos de serviços.
+
+### Métodos para proteger o usuário-raiz
+
+O usuário-raiz da conta AWS é a identidade mais poderosa e, portanto, precisa de proteção máxima. Existem métodos específicos que ajudam a reduzir riscos e garantir que essa conta não seja comprometida.
+
+- Autenticação Multifator (MFA):
+
+   - Adicionar MFA é a medida mais importante.
+
+   - Pode ser feita via aplicativo autenticador (TOTP), chave física (FIDO2/U2F) ou SMS.
+
+   - Garante que mesmo se a senha for comprometida, o acesso não será possível sem o segundo fator.
+
+- Senha forte e única:
+
+   - Usar senha longa, complexa e exclusiva.
+
+   - Nunca reutilizar senhas de outros serviços.
+
+   - Armazenar em gerenciador de senhas seguro.
+
+- Uso restrito da conta raiz:
+
+   - Utilizar apenas para tarefas críticas (ex.: fechar conta, alterar informações de pagamento).
+
+   - Criar usuários IAM com permissões específicas para tarefas diárias.
+
+- Monitoramento de acessos:
+
+   - Habilitar AWS CloudTrail para registrar qualquer atividade da conta raiz.
+
+   - Configurar alertas no Amazon CloudWatch para detectar uso inesperado.
+
+- Armazenamento seguro de credenciais:
+
+   - Nunca expor ou compartilhar as credenciais da conta raiz.
+
+   - Evitar uso de chaves de acesso para o usuário-raiz (recomendação da AWS).
+
+- Revisão periódica:
+
+   - Conferir se a conta raiz está protegida com MFA.
+
+   - Validar se não há chaves de acesso ativas associadas ao usuário-raiz.
+
 # Princípio de menor privilégio
 
 O Princípio de Menor Privilégio (Least Privilege Principle) é um dos fundamentos da segurança da informação e da governança em ambientes de TI, especialmente na nuvem AWS.
