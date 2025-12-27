@@ -198,6 +198,40 @@ Na AWS, os serviços de arquivos são voltados para cenários em que aplicaçõe
 
 Na AWS, os sistemas de arquivos em cache são usados para integrar ambientes on-premises (datacenters locais) com a nuvem, permitindo que dados armazenados na AWS sejam acessados de forma transparente como se estivessem em sistemas de arquivos locais. O principal serviço é o AWS Storage Gateway.
 
+- AWS Storage Gateway (File Gateway)
+
+   - Permite que aplicações locais acessem objetos armazenados no Amazon S3 como se fossem arquivos em um sistema de arquivos tradicional (NFS/SMB).
+
+   - Os dados mais acessados ficam em cache local, garantindo baixa latência.
+
+   - Ideal para backup, arquivamento e integração de aplicações legadas com a nuvem.
+
+- AWS Storage Gateway (Volume Gateway)
+
+   - Apresenta volumes de armazenamento em blocos para servidores locais.
+
+   - Os dados são replicados para a AWS (EBS/S3) e mantidos em cache local.
+
+   - Uso adequado: integração de aplicações que exigem discos virtuais persistentes.
+
+- AWS Storage Gateway (Tape Gateway)
+
+   - Emula bibliotecas de fitas físicas, mas armazena os dados em S3 Glacier.
+
+   - Permite que sistemas de backup legados continuem funcionando sem mudanças, mas com armazenamento em nuvem.
+
+   - Uso adequado: arquivamento de longo prazo com custo reduzido.
+
+🚨 Pontos de atenção
+
+- O cache local garante baixa latência para dados acessados com frequência.
+
+- O backend na AWS garante durabilidade e escalabilidade.
+
+- É uma solução ideal para ambientes híbridos, onde parte da infraestrutura ainda está on-premises.
+
+- Escolha o tipo de gateway conforme o modelo de dados (arquivos, blocos ou fitas).
+
 
 
 
