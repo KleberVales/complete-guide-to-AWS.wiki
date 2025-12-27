@@ -82,5 +82,21 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
    - Exemplo: Transformar um monólito em microsserviços usando AWS Lambda e containers.
 
+- Retire:
+  
+   Desativar aplicações que não são mais necessárias.
+
+   - Benefício: Redução de custos e simplificação.
+
+   - Exemplo: Encerrar sistemas legados sem uso.
+
+- Retain:  
+
+   Manter algumas aplicações no ambiente atual (on-premises ou híbrido).
+
+   - Benefício: Evita migração desnecessária.
+
+   - Exemplo: Sistemas que não podem ser migrados por requisitos regulatórios.
+
 
 
