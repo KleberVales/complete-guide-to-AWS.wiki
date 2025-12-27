@@ -126,6 +126,34 @@ Funciona em conjunto com Elastic Load Balancing, CloudFront e S3, criando arquit
 
 - Melhor prática: combinar Route 53 + ELB + Auto Scaling para máxima resiliência.
 
+### Principais opções de conectividade de rede com a AWS
+
+Na AWS, existem várias opções de conectividade de rede que permitem integrar sua infraestrutura local (on-premises) ou outras nuvens com a Virtual Private Cloud (VPC). As duas mais conhecidas são AWS VPN e AWS Direct Connect, mas há outras que complementam a estratégia.
+
+- AWS Site-to-Site VPN
+
+   - Conexão criptografada via internet entre sua rede local e a VPC.
+
+   - Rápida de configurar e com custo acessível.
+
+   - Uso adequado: quando precisa de conectividade segura, mas não exige latência muito baixa.
+
+- AWS Client VPN
+
+   - VPN gerenciada para usuários finais.
+
+   - Permite que funcionários acessem recursos da VPC de forma segura a partir de qualquer lugar.
+
+   - Uso adequado: acesso remoto de colaboradores.
+
+- AWS Direct Connect
+
+   - Conexão dedicada e privada entre seu datacenter e a AWS.
+
+   - Oferece maior largura de banda e menor latência em comparação à VPN.
+
+   - Uso adequado: workloads críticos, transferência de grandes volumes de dados, aplicações sensíveis à latência.
+
 
 
 
