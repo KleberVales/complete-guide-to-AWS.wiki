@@ -122,6 +122,56 @@ Amazon Aurora | MySQL e PostgreSQL | Performance superior, escalabilidade autom�
 
 - Sempre aplicar princípio de menor privilégio no IAM e configurar criptografia (KMS) para proteger dados.
 
+### Bancos de dados NoSQL na AWS
+
+Na AWS, além dos bancos relacionais, existem opções NoSQL que oferecem alta escalabilidade e flexibilidade para trabalhar com dados não estruturados ou semi-estruturados. O principal serviço é o Amazon DynamoDB, mas há outros que podem ser usados dependendo do caso.
+
+- Amazon DynamoDB
+
+   - Banco de dados NoSQL totalmente gerenciado.
+
+   - Oferece latência de milissegundos em qualquer escala.
+
+   - Suporta modelos de chave-valor e documentos.
+
+   - Ideal para aplicações que precisam de alta disponibilidade e escalabilidade automática.
+
+   - Exemplo: sistemas de e-commerce, jogos online, IoT.
+
+- Amazon DocumentDB (compatível com MongoDB)
+
+   - Banco de dados de documentos, compatível com APIs do MongoDB.
+
+   - Ideal para aplicações que usam JSON como formato de dados.
+
+   - Exemplo: catálogos de produtos, perfis de usuários.
+
+- Amazon Keyspaces (para Apache Cassandra)
+
+   - Banco de dados NoSQL baseado em colunas.
+
+   - Compatível com Cassandra Query Language (CQL).
+
+   - Exemplo: aplicações que precisam de escalabilidade global e baixa latência.
+
+📊 Comparação prática
+
+Serviço | Modelo NoSQL | Uso adequado
+-- | -- | --
+DynamoDB | Chave-valor / documentos | Escalabilidade automática, baixa latência
+DocumentDB | Documentos (JSON) | Aplicações compatíveis com MongoDB
+Keyspaces | Colunas distribuídas | Workloads compatíveis com Cassandra
+
+🚨 Pontos de atenção
+
+- Bancos NoSQL são ideais para dados dinâmicos, não estruturados ou de alta escala.
+
+- DynamoDB é o mais usado por ser nativo e totalmente gerenciado.
+
+- Escolha depende do modelo de dados (documentos, chave-valor, colunas).
+
+- Sempre considerar requisitos de latência, escalabilidade e compatibilidade.
+
 
 
 
