@@ -213,6 +213,47 @@ MemoryDB for Redis | Banco em memória com persistência | Workloads críticos q
 
 - Sempre considerar custos de memória RAM, que são mais altos que armazenamento em disco.
 
+# Migração de banco de dados 
+
+### Ferramentas de migração de banco de dados na AWS
+
+Na AWS, existem ferramentas específicas para migração de banco de dados, que ajudam tanto na transferência de dados quanto na conversão de esquemas entre diferentes engines. As duas principais são o AWS Database Migration Service (DMS) e o AWS Schema Conversion Tool (SCT).
+
+- AWS Database Migration Service (AWS DMS)
+
+   - Serviço gerenciado que facilita a migração de dados entre bancos de dados.
+
+   - Suporta migração homogênea (ex.: Oracle → Oracle, MySQL → MySQL) e heterogênea (ex.: Oracle → PostgreSQL).
+
+   - Permite migração com mínima indisponibilidade, mantendo o banco de origem ativo durante o processo.
+
+   - Uso adequado: transferir dados de forma segura e contínua para a AWS ou entre diferentes bancos.
+
+- AWS Schema Conversion Tool (AWS SCT)
+
+   - Ferramenta que converte automaticamente esquemas de banco de dados de um engine para outro.
+
+   - Exemplo: converter tabelas, índices e procedimentos armazenados de Oracle para PostgreSQL ou Aurora.
+
+   - Gera relatórios sobre elementos que não podem ser convertidos automaticamente, ajudando na adaptação manual.
+
+   - Uso adequado: quando há necessidade de migrar entre engines diferentes e ajustar compatibilidade.
+
+📊 Comparação prática
+
+Ferramenta | Função principal | Uso adequado
+-- | -- | --
+AWS DMS | Migração de dados | Transferir dados com mínima indisponibilidade
+AWS SCT | Conversão de esquemas | Migrar entre engines diferentes (Oracle → Aurora)
+
+🚨 Pontos de atenção
+
+- Normalmente, usa-se SCT primeiro para converter o esquema, e depois DMS para migrar os dados.
+
+- É importante validar compatibilidade e ajustar elementos que não podem ser convertidos automaticamente.
+
+- Ambas ferramentas reduzem esforço manual e aceleram migrações complexas.
+
 
 
 
