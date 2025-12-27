@@ -42,7 +42,7 @@ O uso adequado das instâncias Amazon EC2 depende do tipo de carga de trabalho. 
 
    - Exemplo: família p4d ou g5.
 
-**📊 Comparação prática**
+📊 Comparação prática
 
 Família | Uso adequado | Exemplo de instância
 -- | -- | --
@@ -52,15 +52,15 @@ Memória | Bancos de dados em memória | r6g, x2idn
 Armazenamento | Big data, sistemas distribuídos | i4i, d2
 GPU | Machine learning, renderização | p4d, g5
 
-**🚨 Pontos de atenção**
+- 🚨 Pontos de atenção
 
-- Escolher instância errada pode gerar custos altos sem ganho de desempenho.
+   - Escolher instância errada pode gerar custos altos sem ganho de desempenho.
 
-- Sempre avaliar requisitos de CPU, memória, armazenamento e rede antes da escolha.
+   - Sempre avaliar requisitos de CPU, memória, armazenamento e rede antes da escolha.
 
-- Usar o AWS Compute Optimizer para recomendações automáticas.
+   - Usar o AWS Compute Optimizer para recomendações automáticas.
 
-- Considerar modelos de preço (sob demanda, reservada, spot) para otimizar custos.
+   - Considerar modelos de preço (sob demanda, reservada, spot) para otimizar custos.
 
 ### 🚀 Principais opções de contêiner na AWS
 
@@ -101,7 +101,7 @@ GPU | Machine learning, renderização | p4d, g5
    - Uso adequado: aplicações web e APIs que precisam de deploy rápido e simplificado.
 
 
-**📊 Comparação prática**
+📊 Comparação prática
 
 Serviço | Função principal | Uso adequado
 -- | -- | --
@@ -110,15 +110,18 @@ EKS | Kubernetes gerenciado | Portabilidade e ecossistema Kubernetes
 Fargate | Execução serverless | Escala sem gerenciar servidores
 App Runner | Deploy simplificado | Aplicações web e APIs rápidas
 
-**🚨 Pontos de atenção**
+- 🚨 Pontos de atenção
 
-- ECS é ótimo para quem quer simplicidade e não precisa de Kubernetes.
+   - ECS é ótimo para quem quer simplicidade e não precisa de Kubernetes.
 
-- EKS é indicado para equipes que já usam Kubernetes ou querem padrões abertos.
+   - EKS é indicado para equipes que já usam Kubernetes ou querem padrões abertos.
 
-- Fargate reduz complexidade, mas pode ter custo maior em cargas contínuas.
+   - Fargate reduz complexidade, mas pode ter custo maior em cargas contínuas.
 
-- App Runner é ideal para desenvolvedores que querem abstrair infraestrutura.
+   - App Runner é ideal para desenvolvedores que querem abstrair infraestrutura.
+
+### 🚀 Principais opções de computação serverless na AWS
+
 
 
 
