@@ -10,6 +10,96 @@ Na AWS, conformidade significa atender a requisitos legais e regulatórios (como
 
 - Função do cliente: A AWS garante a conformidade da infraestrutura, mas o cliente deve configurar seus workloads de forma a atender às normas aplicáveis.
 
+**🌐 Onde encontrar informações de conformidade na AWS**
+
+Na AWS, informações sobre conformidade estão centralizadas em serviços e portais que ajudam clientes a entender e atender requisitos regulatórios. O principal deles é o AWS Artifact, mas existem outros recursos complementares.
+
+- AWS Artifact
+
+   - Portal de autoatendimento que fornece relatórios de conformidade e certificações da AWS.
+
+   - Disponibiliza documentos como ISO, SOC, PCI DSS, HIPAA e outros.
+
+   - Permite que clientes baixem relatórios para auditorias internas e externas.
+
+- AWS Compliance Center
+
+   - Página pública que explica os programas de conformidade globais da AWS.
+
+   - Oferece guias de melhores práticas e informações sobre regulamentações específicas (ex.: GDPR, LGPD).
+
+- AWS Security & Compliance Documentation
+
+   - Documentação oficial com detalhes sobre controles de segurança, conformidade e auditoria.
+
+   - Inclui guias de configuração para atender requisitos regulatórios.
+
+- AWS Config + Security Hub
+
+   - Serviços que ajudam a monitorar conformidade em tempo real dentro da conta do cliente.
+
+   - Permitem verificar se recursos estão em conformidade com políticas internas e externas.
+
+**🌍 Conformidade por localização geográfica**
+
+As necessidades de conformidade na nuvem — como na AWS — variam bastante de acordo com a localização geográfica e o setor de atuação. Isso acontece porque cada país possui suas próprias leis e regulamentos, e cada indústria tem requisitos específicos de segurança e privacidade.
+
+- União Europeia (GDPR):
+
+   - Regras rígidas sobre proteção de dados pessoais.
+
+   - Exige consentimento explícito e direito ao esquecimento.
+
+   - AWS oferece regiões na UE para manter dados dentro do bloco.
+
+- Brasil (LGPD):
+
+   - Similar ao GDPR, regula coleta, uso e armazenamento de dados pessoais.
+
+   - Empresas precisam garantir transparência e segurança no tratamento de dados.
+
+- Estados Unidos (HIPAA, FedRAMP, CCPA):
+
+   - HIPAA: voltado para saúde, exige proteção de dados médicos.
+
+   - FedRAMP: padrão de segurança para órgãos governamentais.
+
+   - CCPA (Califórnia): regula privacidade de consumidores.
+
+- Ásia-Pacífico (APAC):
+
+   - Países como Japão e Austrália têm normas próprias de privacidade.
+
+   - Muitas vezes exigem que dados sejam armazenados localmente.
+
+**🏥 Conformidade por setor**
+
+- Saúde (HIPAA, LGPD/GDPR):
+
+   - Proteção de dados médicos e confidenciais.
+
+   - Criptografia e controle de acesso são obrigatórios.
+
+- Financeiro (PCI DSS, BACEN, SOX):
+
+   - Regras para transações com cartões de crédito (PCI DSS).
+
+   - No Brasil, o Banco Central exige controles rígidos de segurança.
+
+   - Auditorias frequentes para garantir integridade financeira.
+
+- Governo (FedRAMP, ISO 27001):
+
+   - Exige certificações específicas para uso de nuvem em órgãos públicos.
+
+   - Controle de acesso e monitoramento contínuo são mandatórios.
+
+- Educação:
+
+   - Normas de privacidade para dados de estudantes.
+
+   - Exemplo: FERPA nos EUA.
+
 
 # Governança 
 
@@ -67,7 +157,7 @@ Recursos como backup criptografado e replicação garantem recuperação rápida
 
 - Falhas de configuração (como buckets S3 públicos) continuam sendo uma das maiores causas de incidentes.
 
-**Onde capturar e localizar logs associados à segurança da nuvem**
+** 🌐 Onde capturar e localizar logs associados à segurança da nuvem**
 
 Na AWS, os logs associados à segurança da nuvem são fundamentais para auditoria, monitoramento e resposta a incidentes. Eles podem ser capturados e localizados em diferentes serviços, dependendo do tipo de atividade que você deseja acompanhar.
 
@@ -120,6 +210,42 @@ Na AWS, os logs associados à segurança da nuvem são fundamentais para auditor
 **👉 Em resumo:**
 
 Os logs de segurança na nuvem AWS podem ser capturados em CloudTrail, CloudWatch, Config, S3, ELB, VPC Flow Logs e analisados de forma centralizada em Security Hub e GuardDuty.
+
+**🛡️ Principais serviços de segurança da AWS**
+
+Na AWS, os clientes têm à disposição um conjunto de serviços de segurança que ajudam a proteger recursos, detectar vulnerabilidades e responder a ameaças. Cada serviço tem uma função específica dentro da estratégia de defesa em profundidade.
+
+- Amazon Inspector
+
+   - Serviço de avaliação automática de vulnerabilidades.
+
+   - Analisa instâncias EC2, imagens de contêiner no Amazon ECR e funções Lambda.
+
+   - Identifica falhas de segurança e recomendações de correção.
+
+- AWS Security Hub
+
+   - Centraliza informações de segurança de múltiplos serviços.
+
+   - Fornece uma visão unificada de conformidade e postura de segurança.
+
+   - Integra com GuardDuty, Inspector e outros para gerar relatórios consolidados.
+
+- Amazon GuardDuty
+
+   - Serviço de detecção de ameaças baseado em machine learning.
+
+   - Analisa logs de VPC Flow, CloudTrail e DNS para identificar atividades suspeitas.
+
+   - Detecta comportamentos anômalos como acessos maliciosos ou movimentação lateral.
+
+- AWS Shield
+
+   - Protege contra ataques DDoS.
+
+   - Versão Standard já incluída em todos os serviços da AWS.
+
+   - Versão Advanced oferece proteção adicional, relatórios detalhados e suporte especializado.
 
 
 
