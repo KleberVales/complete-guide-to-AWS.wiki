@@ -10,7 +10,7 @@ Na AWS, conformidade significa atender a requisitos legais e regulatórios (como
 
 - Função do cliente: A AWS garante a conformidade da infraestrutura, mas o cliente deve configurar seus workloads de forma a atender às normas aplicáveis.
 
-### 🌐 Onde encontrar informações de conformidade na AWS
+### Onde encontrar informações de conformidade na AWS
 
 Na AWS, informações sobre conformidade estão centralizadas em serviços e portais que ajudam clientes a entender e atender requisitos regulatórios. O principal deles é o AWS Artifact, mas existem outros recursos complementares.
 
@@ -40,7 +40,7 @@ Na AWS, informações sobre conformidade estão centralizadas em serviços e por
 
    - Permitem verificar se recursos estão em conformidade com políticas internas e externas.
 
-**🌍 Conformidade por localização geográfica**
+### Conformidade por localização geográfica
 
 As necessidades de conformidade na nuvem — como na AWS — variam bastante de acordo com a localização geográfica e o setor de atuação. Isso acontece porque cada país possui suas próprias leis e regulamentos, e cada indústria tem requisitos específicos de segurança e privacidade.
 
@@ -72,7 +72,7 @@ As necessidades de conformidade na nuvem — como na AWS — variam bastante de 
 
    - Muitas vezes exigem que dados sejam armazenados localmente.
 
-**🏥 Conformidade por setor**
+### Conformidade por setor
 
 - Saúde (HIPAA, LGPD/GDPR):
 
@@ -129,7 +129,7 @@ Governança é o conjunto de políticas, controles e processos que garantem o us
 
 Os principais benefícios da segurança na nuvem — como o uso de criptografia — são a proteção de dados confidenciais, a redução de riscos de ataques cibernéticos, a conformidade regulatória e a tranquilidade operacional para empresas que precisam escalar com segurança.
 
-**🌐 Benefícios da segurança na nuvem**
+### Benefícios da segurança na nuvem
 
 - Proteção de dados confidenciais:  
 A criptografia transforma informações em texto cifrado ilegível sem chave de acesso, protegendo dados sensíveis contra acessos não autorizados.
@@ -157,7 +157,7 @@ Recursos como backup criptografado e replicação garantem recuperação rápida
 
 - Falhas de configuração (como buckets S3 públicos) continuam sendo uma das maiores causas de incidentes.
 
-** 🌐 Onde capturar e localizar logs associados à segurança da nuvem**
+### Onde capturar e localizar logs associados à segurança da nuvem
 
 Na AWS, os logs associados à segurança da nuvem são fundamentais para auditoria, monitoramento e resposta a incidentes. Eles podem ser capturados e localizados em diferentes serviços, dependendo do tipo de atividade que você deseja acompanhar.
 
@@ -211,7 +211,7 @@ Na AWS, os logs associados à segurança da nuvem são fundamentais para auditor
 
 Os logs de segurança na nuvem AWS podem ser capturados em CloudTrail, CloudWatch, Config, S3, ELB, VPC Flow Logs e analisados de forma centralizada em Security Hub e GuardDuty.
 
-**🛡️ Principais serviços de segurança da AWS**
+### Principais serviços de segurança da AWS
 
 Na AWS, os clientes têm à disposição um conjunto de serviços de segurança que ajudam a proteger recursos, detectar vulnerabilidades e responder a ameaças. Cada serviço tem uma função específica dentro da estratégia de defesa em profundidade.
 
