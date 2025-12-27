@@ -26,3 +26,33 @@ Ferramentas como AWS Cost Explorer e Trusted Advisor ajudam a identificar recurs
 - Economia em continuidade de negócios:  
 Alta disponibilidade e recuperação de desastres já embutidas na infraestrutura da AWS reduzem custos de soluções próprias.
 
+**🚨 Pontos de atenção**
+
+- Custos variáveis podem surpreender se não houver monitoramento.
+
+- É essencial aplicar práticas de FinOps (gestão financeira da nuvem).
+
+- Nem sempre migrar “como está” (lift-and-shift) gera economia imediata; muitas vezes é preciso re-arquitetar aplicações para aproveitar os benefícios da nuvem.
+
+# Função dos custos fixos em comparação com os custos variáveis
+
+Na análise econômica e financeira, custos fixos e custos variáveis têm funções diferentes dentro da gestão de uma empresa. Entender essa distinção é essencial para precificação, planejamento e tomada de decisão.
+
+**📊 Custos Fixos**
+
+- Definição: São aqueles que não mudam com o volume de produção ou vendas.
+
+- Função: Garantem a estrutura mínima de operação da empresa.
+
+- Exemplos: aluguel, salários administrativos, seguros, depreciação de máquinas.
+
+- Impacto:
+
+   - Representam um compromisso constante, mesmo sem produção.
+
+   - Influenciam diretamente o ponto de equilíbrio (break-even).
+
+
+
+
+
