@@ -222,4 +222,51 @@ O Princípio de Menor Privilégio (Least Privilege Principle) é um dos fundamen
 
 Boa prática de governança: Facilita auditorias e demonstra controle sobre acessos.
 
+### Definição de grupos, usuários, políticas personalizadas e políticas gerenciadas em conformidade com o princípio de menor privilégio
+
+Na AWS IAM, a definição de grupos, usuários, políticas personalizadas e políticas gerenciadas deve sempre seguir o princípio de menor privilégio, ou seja, conceder apenas as permissões estritamente necessárias para cada identidade ou recurso.
+
+**👥 Usuários**
+
+- Definição: Representam pessoas ou aplicações que precisam acessar a AWS.
+
+- Prática recomendada:
+
+   - Criar um usuário IAM para cada pessoa (nunca compartilhar credenciais).
+
+   - Associar apenas permissões mínimas necessárias.
+
+   - Usar MFA para contas críticas.
+
+**👥 Grupos**
+
+- Definição: Conjunto de usuários com permissões comuns.
+
+- Prática recomendada:
+
+   - Criar grupos por função (ex.: Developers, Admins, Auditors).
+
+   - Atribuir políticas ao grupo em vez de diretamente ao usuário.
+
+   - Facilita governança e auditoria.
+
+**📜 Políticas personalizadas**
+
+- Definição: Criadas pelo cliente em formato JSON para atender necessidades específicas.
+
+- Prática recomendada:
+
+   - Especificar permissões detalhadas (ex.: permitir apenas s3:GetObject em um bucket específico).
+
+   - Aplicar condições (ex.: acesso permitido apenas de um IP corporativo).
+
+   - Revisar periodicamente para evitar permissões excessivas.
+
+
+
+
+
+
+
+
 
