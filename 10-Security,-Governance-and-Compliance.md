@@ -247,6 +247,34 @@ Na AWS, os clientes têm à disposição um conjunto de serviços de segurança 
 
    - Versão Advanced oferece proteção adicional, relatórios detalhados e suporte especializado.
 
+### 🔐 Opções de criptografia na AWS
+
+Na AWS (e em segurança da nuvem em geral), existem diferentes opções de criptografia que ajudam a proteger dados em diferentes estágios: em trânsito, em repouso e até em uso.
+
+- Criptografia em trânsito (Encryption in Transit)
+
+   - Protege dados enquanto estão sendo transferidos entre clientes, aplicações e serviços.
+
+   - Usa protocolos como TLS/SSL para conexões seguras.
+
+   - Exemplo: comunicação segura entre um navegador e um bucket S3 via HTTPS.
+
+- Criptografia em repouso (Encryption at Rest)
+
+   - Protege dados armazenados em discos, bancos de dados ou buckets.
+
+   - Usa chaves gerenciadas pelo AWS Key Management Service (KMS) ou chaves próprias do cliente.
+
+   - Exemplo: dados armazenados em EBS, S3, RDS ou DynamoDB criptografados automaticamente.
+
+- Criptografia em uso (Encryption in Use)
+
+   - Protege dados enquanto estão sendo processados na memória.
+
+   - Utiliza técnicas como confidential computing e enclaves seguros (ex.: AWS Nitro Enclaves).
+
+   - Exemplo: processamento de dados sensíveis em ambientes isolados para evitar exposição.
+
 
 
 
