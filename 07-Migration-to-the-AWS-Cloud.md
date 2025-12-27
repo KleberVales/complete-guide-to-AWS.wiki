@@ -98,5 +98,18 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
    - Exemplo: Sistemas que não podem ser migrados por requisitos regulatórios.
 
+**📊 Comparação rápida**
+
+Estratégia | Esforço | Benefício | Exemplo prático
+-- | -- | -- | --
+Rehost | Baixo | Migração rápida | Servidores → EC2
+Replatform | Médio | Otimização moderada | Banco → RDS
+Repurchase | Médio | Redução de manutenção | CRM → SaaS
+Refactor | Alto | Escalabilidade e inovação | Monólito → Microsserviços
+Retire | Baixo | Corte de custos | Sistema legado
+Retain | Nulo | Evita esforço desnecessário | App regulatório
+
+
+
 
 
