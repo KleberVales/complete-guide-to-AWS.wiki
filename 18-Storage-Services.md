@@ -116,6 +116,44 @@ O Amazon S3 oferece diferentes storage classes para equilibrar custo, desempenho
 
 - Sempre considerar trade-off entre custo e tempo de acesso.
 
+### Soluções de armazenamento em bloco na AWS
+
+- Amazon Elastic Block Store (EBS)
+
+   - Armazenamento em blocos persistente, anexado a instâncias EC2.
+
+   - Funciona como um disco virtual que continua existindo mesmo após a instância ser desligada.
+
+   - Suporta diferentes tipos de volumes:
+
+      - General Purpose SSD (gp3/gp2) → balanceia custo e desempenho.
+
+      - Provisioned IOPS SSD (io2/io1) → alta performance para bancos de dados críticos.
+
+      - Throughput Optimized HDD (st1) → ideal para grandes volumes de dados sequenciais.
+
+      - Cold HDD (sc1) → baixo custo para dados raramente acessados.
+
+   - Uso adequado: sistemas operacionais, bancos de dados, aplicações que exigem persistência e alta confiabilidade.
+
+- Instance Store (Armazenamento de instância)
+
+   - Armazenamento em blocos efêmero, diretamente ligado ao hardware físico da instância EC2.
+
+   - Os dados são perdidos quando a instância é interrompida, desligada ou encerrada.
+
+   - Oferece altíssima performance, já que está fisicamente acoplado ao host.
+
+   - Uso adequado: cache temporário, buffers, dados transitórios ou aplicações que podem reconstruir os dados facilmente.
+
+🚨 Pontos de atenção
+
+- EBS é a escolha padrão para armazenamento confiável e persistente.
+
+- Instance Store deve ser usado apenas para dados temporários, pois não sobrevive a reinicializações.
+
+- Sempre considerar custo vs performance: EBS oferece flexibilidade, enquanto Instance Store oferece velocidade bruta.
+
 
 
 
