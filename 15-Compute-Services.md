@@ -60,7 +60,67 @@ GPU | Machine learning, renderização | p4d, g5
 
 - Usar o AWS Compute Optimizer para recomendações automáticas.
 
-Considerar modelos de preço (sob demanda, reservada, spot) para otimizar custos.
+- Considerar modelos de preço (sob demanda, reservada, spot) para otimizar custos.
+
+### 🚀 Principais opções de contêiner na AWS
+
+- Amazon ECS (Elastic Container Service)
+
+   - Serviço de orquestração de contêineres nativo da AWS.
+
+   - Ideal para quem quer simplicidade e integração direta com outros serviços AWS.
+
+   - Suporta execução em EC2 ou AWS Fargate (sem servidor).
+
+   - Uso adequado: aplicações que precisam de gestão simplificada e forte integração com a AWS.
+
+- Amazon EKS (Elastic Kubernetes Service)
+
+   - Serviço gerenciado de Kubernetes.
+
+   - Ideal para quem já usa Kubernetes ou precisa de portabilidade entre nuvens.
+
+   - Suporta execução em EC2 ou Fargate.
+
+   - Uso adequado: aplicações que exigem flexibilidade, padrões abertos e ecossistema Kubernetes.
+
+- AWS Fargate
+
+   - Serviço de execução serverless para contêineres.
+
+   - Elimina necessidade de gerenciar servidores ou clusters.
+
+   - Uso adequado: workloads que precisam de escala automática e sem gerenciamento de infraestrutura.
+
+- Amazon App Runner
+
+   - Serviço totalmente gerenciado para rodar aplicações em contêineres ou código diretamente.
+
+   - Ideal para desenvolvedores que querem focar apenas no código.
+
+   - Uso adequado: aplicações web e APIs que precisam de deploy rápido e simplificado.
+
+
+**📊 Comparação prática**
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+ECS | Orquestração nativa AWS | Simplicidade e integração direta
+EKS | Kubernetes gerenciado | Portabilidade e ecossistema Kubernetes
+Fargate | Execução serverless | Escala sem gerenciar servidores
+App Runner | Deploy simplificado | Aplicações web e APIs rápidas
+
+**🚨 Pontos de atenção**
+
+- ECS é ótimo para quem quer simplicidade e não precisa de Kubernetes.
+
+- EKS é indicado para equipes que já usam Kubernetes ou querem padrões abertos.
+
+- Fargate reduz complexidade, mas pode ter custo maior em cargas contínuas.
+
+- App Runner é ideal para desenvolvedores que querem abstrair infraestrutura.
+
+
 
 
 
