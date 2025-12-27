@@ -109,6 +109,60 @@ Refactor | Alto | Escalabilidade e inovação | Monólito → Microsserviços
 Retire | Baixo | Corte de custos | Sistema legado
 Retain | Nulo | Evita esforço desnecessário | App regulatório
 
+# AWS Cloud Adoption Framework
+
+O AWS Cloud Adoption Framework (AWS CAF) é um guia estruturado de boas práticas que ajuda organizações a planejar e acelerar sua jornada para a nuvem, alinhando pessoas, processos e tecnologia. Ele organiza capacidades em diferentes perspectivas para garantir que a adoção da nuvem seja segura, eficiente e integrada aos objetivos de negócio.
+
+**🌐 O que é o AWS CAF**
+
+- É um framework de transformação digital criado pela AWS.
+
+- Fornece orientações, ferramentas e melhores práticas para avaliar a prontidão da empresa e planejar a migração para a nuvem.
+
+- Ajuda a alinhar estratégia de negócios com implementação técnica.
+
+**⚙️ As 6 perspectivas do AWS CAF**
+
+Cada perspectiva representa um conjunto de capacidades que diferentes áreas da organização devem desenvolver durante a adoção da nuvem.
+
+- Business: Alinhar objetivos de negócio com a estratégia de nuvem.
+
+- People: Desenvolver habilidades e cultura organizacional para suportar a transformação.
+
+- Governance: Definir políticas, controles e gestão de riscos.
+
+- Platform: Construir a base técnica (rede, computação, armazenamento, serviços).
+
+- Security: Garantir proteção de dados, conformidade e controles de acesso.
+
+- Operations: Estabelecer processos de monitoramento, suporte e melhoria contínua.
+
+**🚨 Pontos de atenção**
+
+- O AWS CAF não é um plano único, mas um guia adaptável às necessidades de cada empresa.
+
+- Requer envolvimento de múltiplos stakeholders (TI, negócios, segurança, operações).
+
+- Deve ser usado em conjunto com outros frameworks da AWS, como o Well-Architected Framework.
+
+# AWS Snowball
+
+O AWS Snowball é um dispositivo físico seguro da família AWS Snow usado para transferência de grandes volumes de dados (terabytes ou petabytes) entre ambientes locais e a nuvem AWS, além de suportar computação de borda em locais remotos ou com conectividade limitada
+
+**🌐 O que é o AWS Snowball**
+
+- É parte da AWS Snow Family, que inclui Snowcone, Snowball e Snowmobile.
+
+- Funciona como um appliance robusto e portátil que a AWS envia ao cliente.
+
+- Permite mover dados de forma offline, evitando custos e lentidão de transferências pela internet.
+
+- Também pode executar processamento local (edge computing), útil em ambientes industriais, militares ou remotos.
+
+
+
+
+
 
 
 
