@@ -58,5 +58,13 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
    * Exemplo: Mover servidores de um data center para instâncias EC2.
 
+- Replatform (Lift, Tinker and Shift): 
+ 
+   Fazer pequenas otimizações durante a migração, sem alterar a arquitetura principal.
+
+   - Benefício: Melhor desempenho com pouco esforço.
+
+   - Exemplo: Migrar banco de dados para Amazon RDS em vez de manter em VM.
+
 
 
