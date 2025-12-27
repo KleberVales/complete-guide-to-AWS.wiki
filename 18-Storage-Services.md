@@ -232,6 +232,45 @@ Na AWS, os sistemas de arquivos em cache são usados para integrar ambientes on-
 
 - Escolha o tipo de gateway conforme o modelo de dados (arquivos, blocos ou fitas).
 
+### Casos de uso das políticas de ciclo de vida
+
+- Otimização de custos com dados raramente acessados
+
+   - Mover objetos do S3 Standard para S3 Standard-IA ou S3 Glacier após determinado período.
+
+   - Exemplo: logs de aplicação que só precisam ser mantidos por alguns meses.
+
+- Arquivamento de longo prazo
+
+   - Transferir dados para S3 Glacier Deep Archive após anos de retenção.
+
+   - Exemplo: registros fiscais ou médicos que devem ser guardados por 5–10 anos.
+
+- Exclusão automática de dados
+
+   - Configurar regras para excluir objetos após certo tempo.
+
+   - Exemplo: arquivos temporários ou backups que só precisam existir por 30 dias.
+
+- Gerenciamento de versões
+
+   - Em buckets com versionamento habilitado, mover versões antigas para classes mais baratas ou excluí-las.
+
+   - Exemplo: manter apenas a versão mais recente de documentos e arquivar as anteriores.
+
+- Ciclo de vida de dados em data lakes
+
+   - Dados brutos podem ser mantidos em S3 Standard para análise inicial e depois migrados para Glacier.
+
+   - Exemplo: pipelines de big data que processam dados históricos.
+
+🚨 Pontos de atenção
+
+- Políticas de ciclo de vida são aplicadas automaticamente, sem necessidade de intervenção manual.
+
+- É importante definir regras alinhadas a compliance e requisitos legais.
+
+- Usar ciclo de vida junto com Intelligent-Tiering pode maximizar economia sem perder acessibilidade.
 
 
 
