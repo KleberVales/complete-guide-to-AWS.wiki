@@ -94,6 +94,38 @@ A segurança em uma VPC (Virtual Private Cloud) é garantida por mecanismos como
 
 - Melhor prática: usar camadas de segurança combinadas (defesa em profundidade).
 
+### Finalidades principais do Amazon Route 53
+
+O Amazon Route 53 é o serviço de DNS gerenciado da AWS, cuja finalidade principal é rotear usuários de forma confiável e escalável para aplicações na internet, além de oferecer registro de domínios, balanceamento de carga e monitoramento de saúde
+
+- Resolução de nomes DNS:  
+Traduz nomes de domínio (ex.: meusite.com) em endereços IP para que usuários possam acessar aplicações.
+
+- Registro de domínios:  
+Permite registrar e gerenciar domínios diretamente pela AWS.
+
+- Roteamento inteligente:  
+Direciona tráfego com base em políticas como geolocalização, latência ou failover.
+
+   - Exemplo: enviar usuários da América do Sul para servidores em São Paulo.
+
+- Monitoramento de saúde:  
+Verifica se endpoints estão ativos e redireciona tráfego automaticamente em caso de falha.
+
+- Alta disponibilidade e escalabilidade:  
+Servidores DNS distribuídos globalmente garantem resposta rápida e confiável, mesmo em picos de tráfego.
+
+- Integração com outros serviços AWS:  
+Funciona em conjunto com Elastic Load Balancing, CloudFront e S3, criando arquiteturas resilientes.
+
+🚨 Pontos de atenção
+
+- Route 53 é pago por consulta DNS e registro de domínios, então é importante avaliar custos em ambientes de alto tráfego.
+
+- O serviço é crítico para disponibilidade: uma configuração incorreta pode tornar aplicações inacessíveis.
+
+- Melhor prática: combinar Route 53 + ELB + Auto Scaling para máxima resiliência.
+
 
 
 
