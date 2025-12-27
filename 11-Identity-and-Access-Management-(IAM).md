@@ -83,5 +83,31 @@ Usar AWS CloudTrail para registrar qualquer atividade da conta raiz.
 
    - Encerramento da conta.
 
+# Princípio de menor privilégio
+
+O Princípio de Menor Privilégio (Least Privilege Principle) é um dos fundamentos da segurança da informação e da governança em ambientes de TI, especialmente na nuvem AWS.
+
+- Definição: Cada usuário, aplicação ou serviço deve ter apenas as permissões estritamente necessárias para executar suas funções, nada além disso.
+
+- Objetivo: Reduzir a superfície de ataque e minimizar os riscos de acessos indevidos ou acidentais.
+
+**Benefícios**
+
+- Segurança reforçada: Limita o impacto de credenciais comprometidas.
+
+- Conformidade regulatória: Atende normas como GDPR, LGPD e HIPAA, que exigem controle de acesso rigoroso.
+
+- Redução de erros humanos: Evita que usuários executem ações críticas por engano.
+
+Boa prática de governança: Facilita auditorias e demonstra controle sobre acessos.
+
+
+
+
+
+
+
+
+
 
 
