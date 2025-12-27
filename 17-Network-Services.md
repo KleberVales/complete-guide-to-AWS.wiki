@@ -154,6 +154,30 @@ Na AWS, existem várias opções de conectividade de rede que permitem integrar 
 
    - Uso adequado: workloads críticos, transferência de grandes volumes de dados, aplicações sensíveis à latência.
 
+- Transit Gateway
+
+   - Facilita a interconexão de múltiplas VPCs e redes locais.
+
+   - Simplifica a gestão de topologias complexas.
+
+   - Uso adequado: ambientes multi-VPC ou híbridos.
+
+- VPC Peering
+
+   - Conecta duas VPCs diretamente, permitindo comunicação privada entre elas.
+
+   - Uso adequado: integração de aplicações em diferentes VPCs sem necessidade de internet.
+
+🚨 Pontos de atenção
+
+- VPN é mais rápida de configurar, mas depende da internet pública.
+
+- Direct Connect é mais confiável e performático, mas exige contrato com provedores e maior custo.
+
+- Transit Gateway é ideal para arquiteturas complexas.
+
+- VPC Peering é simples, mas não escala bem em ambientes com muitas VPCs.
+
 
 
 
