@@ -122,6 +122,70 @@ App Runner | Deploy simplificado | Aplicações web e APIs rápidas
 
 ### 🚀 Principais opções de computação serverless na AWS
 
+Na AWS, existem várias opções de computação sem servidor (serverless), e reconhecer o uso adequado de cada uma é essencial para escolher a solução certa para sua aplicação.
+
+- AWS Lambda
+
+   - Executa código em resposta a eventos (event-driven).
+
+   - Suporta diversas linguagens (Python, Node.js, Java, Go, etc.).
+
+   - Escala automaticamente conforme a demanda.
+
+   - Uso adequado: funções pequenas e independentes, processamento de eventos, automação, APIs serverless.
+
+   - Exemplo: processar uploads em um bucket S3 ou responder a requisições HTTP via API Gateway.
+
+- AWS Fargate
+
+   - Serviço para executar contêineres sem gerenciar servidores.
+
+   - Funciona com Amazon ECS e Amazon EKS.
+
+   - Escala automaticamente os contêineres conforme a carga.
+
+   - Uso adequado: aplicações em contêiner que precisam rodar continuamente ou em escala, sem gerenciar infraestrutura.
+
+   - Exemplo: rodar uma aplicação web em contêiner ou um microserviço em Kubernetes.
+
+- Amazon API Gateway (com Lambda ou Fargate)
+
+   - Cria e gerencia APIs sem servidor.
+
+   - Uso adequado: expor endpoints REST ou WebSocket sem precisar de servidores dedicados.
+
+- Step Functions
+
+   - Orquestração de fluxos serverless.
+
+   - Uso adequado: coordenar múltiplas funções Lambda ou serviços em workflows complexos.
+
+- App Runner
+
+   - Executa aplicações web e APIs diretamente a partir de código ou contêiner.
+
+   - Uso adequado: deploy rápido de aplicações sem precisar configurar ECS/EKS.
+
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+Lambda | Executar código sob demanda | Processamento de eventos, automação
+Fargate | Executar contêineres sem servidor | Aplicações contínuas em contêiner
+API Gateway | Gerenciar APIs serverless | Expor endpoints REST/WebSocket
+Step Functions | Orquestrar workflows | Coordenação de múltiplas funções
+App Runner | Deploy simplificado | Aplicações web e APIs rápidas
+
+🚨 Pontos de atenção
+
+- Lambda é ideal para cargas curtas e event-driven, mas não para processos longos.
+
+- Fargate é melhor para workloads contínuos ou complexos em contêineres.
+
+- App Runner abstrai infraestrutura, mas tem menos flexibilidade que ECS/EKS.
+
+- Sempre considerar custos e tempo de execução: Lambda cobra por invocação e tempo de execução, Fargate cobra por recursos provisionados.
+
 
 
 
