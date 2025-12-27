@@ -104,6 +104,18 @@ O Amazon S3 oferece diferentes storage classes para equilibrar custo, desempenho
 
    - Uso: arquivamento de longo prazo (ex.: dados fiscais, históricos).
 
+🚨 Pontos de atenção
+
+- Standard é ideal para dados ativos.
+
+- Intelligent-Tiering é ótimo para cenários onde não se sabe o padrão de acesso.
+
+- IA e One Zone-IA reduzem custos, mas exigem cuidado com disponibilidade.
+
+- Glacier é voltado para arquivamento, com diferentes tempos de recuperação.
+
+- Sempre considerar trade-off entre custo e tempo de acesso.
+
 
 
 
