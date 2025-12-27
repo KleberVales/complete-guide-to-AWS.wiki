@@ -84,6 +84,42 @@ Além dos serviços nativos de segurança da AWS, é importante compreender que 
 
 A AWS disponibiliza informações de segurança em diversos canais oficiais, que ajudam clientes a entender boas práticas, serviços e atualizações.
 
+- AWS Knowledge Center
+
+   - Base de conhecimento com artigos de suporte e respostas para dúvidas frequentes.
+
+   - Inclui guias práticos sobre segurança, identidade e conformidade.
+
+   - Exemplo: como configurar MFA para proteger a conta raiz.
+
+- AWS Security Center
+
+   - Portal centralizado com recursos de segurança, conformidade e privacidade.
+
+   - Reúne whitepapers, relatórios de auditoria e melhores práticas.
+
+   - Útil para quem precisa atender normas como GDPR, HIPAA ou PCI DSS.
+
+- Blog de Segurança da AWS (AWS Security Blog)
+
+   - Publica artigos técnicos, novidades de serviços e casos de uso.
+
+   - Excelente para acompanhar atualizações e tendências de segurança na nuvem.
+
+   - Exemplo: posts sobre novas funcionalidades do GuardDuty ou Security Hub.
+
+- AWS Artifact
+
+   - Repositório de relatórios de conformidade e certificações.
+
+   - Permite baixar documentos oficiais (ex.: SOC 2, ISO 27001).
+
+- Documentação oficial da AWS
+
+   - Cada serviço possui seção dedicada à segurança.
+
+   - Exemplo: documentação do S3 explicando criptografia em repouso e em trânsito.
+
 
 
 
