@@ -95,6 +95,33 @@ Na AWS, os bancos de dados relacionais são oferecidos principalmente por meio d
 
    - Uso adequado: aplicações que precisam de bancos relacionais tradicionais com menor esforço de manutenção.
 
+- Amazon Aurora
+
+   - Banco de dados relacional compatível com MySQL e PostgreSQL, mas desenvolvido pela AWS.
+
+   - Oferece desempenho até 5x maior que MySQL e 3x maior que PostgreSQL em hardware equivalente.
+
+   - Escalabilidade automática e alta disponibilidade integrada (Multi-AZ).
+
+   - Uso adequado: aplicações modernas que precisam de alta performance e resiliência, sem perder compatibilidade com SQL.
+
+📊 Comparação prática
+
+Serviço | Compatibilidade | Diferencial | Uso adequado
+-- | -- | -- | --
+Amazon RDS | MySQL, PostgreSQL, MariaDB, Oracle, SQL Server | Serviço gerenciado com suporte a múltiplas engines | Aplicações que já usam bancos relacionais tradicionais
+Amazon Aurora | MySQL e PostgreSQL | Performance superior, escalabilidade automática | Aplicações modernas que exigem alta performance
+
+🚨 Pontos de atenção
+
+- Ambos são relacionais, ou seja, usam modelo de tabelas e SQL.
+
+- Aurora é indicado para workloads críticos e de alta escala.
+
+- RDS é mais flexível em termos de engines suportadas.
+
+- Sempre aplicar princípio de menor privilégio no IAM e configurar criptografia (KMS) para proteger dados.
+
 
 
 
