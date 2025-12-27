@@ -58,58 +58,6 @@ O AWS IAM Identity Center (antigo AWS Single Sign-On) é o serviço recomendado 
 
 - Auditoria e conformidade: Integração com CloudTrail para rastrear acessos e atividades.
 
-### Chaves de acesso
-
-Na AWS, o gerenciamento de credenciais é um ponto crítico de segurança. Ele envolve chaves de acesso, políticas de senha e o uso de serviços como AWS Secrets Manager e AWS Systems Manager Parameter Store para proteger informações sensíveis.
-
-- O que são: Credenciais compostas por um Access Key ID e uma Secret Access Key.
-
-- Uso: Permitem que aplicações ou usuários façam chamadas programáticas à AWS (via CLI, SDKs ou APIs).
-
-- Boas práticas:
-
-   - Não usar chaves de acesso para usuários humanos (preferir login via IAM + MFA).
-
-   - Rotacionar chaves regularmente.
-
-   - Nunca expor chaves em código ou repositórios públicos.
-
-   - Usar IAM Roles em vez de chaves fixas sempre que possível.
-
-**Políticas de senha**
-
-- Definição: Regras que determinam como senhas de usuários IAM devem ser criadas e mantidas.
-
-- Configurações comuns:
-
-   - Comprimento mínimo.
-
-   - Complexidade (maiúsculas, minúsculas, números e caracteres especiais).
-
-   - Expiração periódica.
-
-   - Bloqueio após tentativas de login inválidas.
-
-- Objetivo: Garantir que credenciais de usuários sejam fortes e reduzam risco de ataques de força bruta.
-
-**Armazenamento de credenciais**
-
-- AWS Secrets Manager
-
-   - Serviço para armazenar e gerenciar segredos (senhas, chaves de API, tokens).
-
-   - Permite rotação automática de credenciais (ex.: senhas de banco de dados).
-
-   - Integração com serviços como RDS, Redshift e DocumentDB.
-
-- AWS Systems Manager Parameter Store
-
-   - Armazena valores de configuração e segredos em parâmetros.
-
-   - Suporta criptografia com AWS KMS.
-
-   - Útil para aplicações que precisam recuperar configurações seguras em tempo de execução.
-
 
 # Importância de proteger a conta de usuário-raiz da AWS 
 
@@ -177,6 +125,103 @@ O Princípio de Menor Privilégio (Least Privilege Principle) é um dos fundamen
 - Redução de erros humanos: Evita que usuários executem ações críticas por engano.
 
 Boa prática de governança: Facilita auditorias e demonstra controle sobre acessos.
+
+
+# Chaves de acesso
+
+Na AWS, o gerenciamento de credenciais é um ponto crítico de segurança. Ele envolve chaves de acesso, políticas de senha e o uso de serviços como AWS Secrets Manager e AWS Systems Manager Parameter Store para proteger informações sensíveis.
+
+- O que são: Credenciais compostas por um Access Key ID e uma Secret Access Key.
+
+- Uso: Permitem que aplicações ou usuários façam chamadas programáticas à AWS (via CLI, SDKs ou APIs).
+
+- Boas práticas:
+
+   - Não usar chaves de acesso para usuários humanos (preferir login via IAM + MFA).
+
+   - Rotacionar chaves regularmente.
+
+   - Nunca expor chaves em código ou repositórios públicos.
+
+   - Usar IAM Roles em vez de chaves fixas sempre que possível.
+
+**Políticas de senha**
+
+- Definição: Regras que determinam como senhas de usuários IAM devem ser criadas e mantidas.
+
+- Configurações comuns:
+
+   - Comprimento mínimo.
+
+   - Complexidade (maiúsculas, minúsculas, números e caracteres especiais).
+
+   - Expiração periódica.
+
+   - Bloqueio após tentativas de login inválidas.
+
+- Objetivo: Garantir que credenciais de usuários sejam fortes e reduzam risco de ataques de força bruta.
+
+**Armazenamento de credenciais**
+
+- AWS Secrets Manager
+
+   - Serviço para armazenar e gerenciar segredos (senhas, chaves de API, tokens).
+
+   - Permite rotação automática de credenciais (ex.: senhas de banco de dados).
+
+   - Integração com serviços como RDS, Redshift e DocumentDB.
+
+- AWS Systems Manager Parameter Store
+
+   - Armazena valores de configuração e segredos em parâmetros.
+
+   - Suporta criptografia com AWS KMS.
+
+   - Útil para aplicações que precisam recuperar configurações seguras em tempo de execução.
+
+# Métodos de autenticação na AWS
+
+Na AWS, existem diversos métodos de autenticação que ajudam a proteger identidades e acessos, garantindo que apenas usuários ou serviços autorizados possam interagir com os recursos.
+
+- Autenticação Multifator (MFA)
+
+   - Adiciona uma camada extra de segurança além da senha ou chave.
+
+   - Pode ser feita via aplicativo autenticador (TOTP), chave de segurança física (FIDO2/U2F) ou SMS.
+
+   - Recomendado especialmente para a conta raiz e usuários com privilégios administrativos.
+
+- IAM Identity Center (antigo AWS SSO)
+
+   - Permite login único (Single Sign-On) para múltiplas contas AWS e aplicações corporativas.
+
+   - Integra com provedores de identidade externos (ex.: Active Directory, Okta, Azure AD).
+
+   - Usuários acessam um portal centralizado e recebem permissões definidas por permission sets.
+
+- Perfis do IAM entre contas (Cross-Account Roles)
+
+   - Permitem que usuários ou serviços de uma conta assumam permissões temporárias em outra conta.
+
+   - Evitam compartilhamento de credenciais fixas.
+
+   - Exemplo: uma equipe de segurança em uma conta central acessando recursos em contas de produção.
+
+- Chaves de acesso programáticas (Access Keys)
+
+   - Usadas para autenticação via CLI, SDKs ou APIs.
+
+   - Devem ser rotacionadas e nunca expostas em código.
+
+   - Melhor prática: substituir por IAM Roles sempre que possível.
+
+- Federated Access (Acesso Federado)
+
+   - Usuários corporativos autenticam via provedores externos (SAML 2.0, OIDC).
+
+   - Evita criação de múltiplos usuários IAM.
+
+   - Exemplo: login na AWS usando credenciais do Active Directory da empresa.
 
 
 
