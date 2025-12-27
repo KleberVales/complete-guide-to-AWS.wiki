@@ -52,7 +52,7 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
 - Rehost (Lift and Shift): 
  
-Migrar aplicações para a nuvem sem grandes mudanças.
+   Migrar aplicações para a nuvem sem grandes mudanças.
 
    * Benefício: Rápido e simples.
 
