@@ -194,6 +194,10 @@ Na AWS, os serviços de arquivos são voltados para cenários em que aplicaçõe
 
 - Custos variam conforme tipo de FSx e volume de dados.
 
+### Sistemas de arquivos em cache na AWS
+
+Na AWS, os sistemas de arquivos em cache são usados para integrar ambientes on-premises (datacenters locais) com a nuvem, permitindo que dados armazenados na AWS sejam acessados de forma transparente como se estivessem em sistemas de arquivos locais. O principal serviço é o AWS Storage Gateway.
+
 
 
 
