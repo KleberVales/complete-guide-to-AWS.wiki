@@ -73,6 +73,28 @@ Banco gerenciado (RDS/Aurora/DynamoDB) | Menos manutenção, escalabilidade, alt
 
 - Sempre considerar custos de operação vs custos de serviço gerenciado.
 
+### Bancos de dados relacionais na AWS
+
+Na AWS, os bancos de dados relacionais são oferecidos principalmente por meio de serviços gerenciados como Amazon RDS e Amazon Aurora, que permitem trabalhar com dados estruturados em tabelas, colunas e linhas, usando SQL como linguagem de consulta.
+
+- Amazon RDS (Relational Database Service)
+
+   - Serviço gerenciado que suporta várias engines de banco de dados relacionais:
+
+      - MySQL
+
+      - PostgreSQL
+
+      - MariaDB
+
+      - Oracle
+
+      - Microsoft SQL Server
+
+   - Automatiza tarefas administrativas como backups, patching, replicação e escalabilidade.
+
+   - Uso adequado: aplicações que precisam de bancos relacionais tradicionais com menor esforço de manutenção.
+
 
 
 
