@@ -262,6 +262,18 @@ Na AWS IAM, a definição de grupos, usuários, políticas personalizadas e pol�
 
    - Revisar periodicamente para evitar permissões excessivas.
 
+**📜 Políticas gerenciadas**
+
+- Definição: Criadas e mantidas pela AWS ou pelo cliente para uso geral.
+
+- Prática recomendada:
+
+   - Usar políticas gerenciadas pela AWS para casos comuns (ex.: AmazonS3ReadOnlyAccess).
+
+   - Combinar com políticas personalizadas para cenários específicos.
+
+   - Evitar aplicar políticas amplas como AdministratorAccess sem necessidade.
+
 
 
 
