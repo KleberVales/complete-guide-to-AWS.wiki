@@ -186,6 +186,102 @@ App Runner | Deploy simplificado | Aplicações web e APIs rápidas
 
 - Sempre considerar custos e tempo de execução: Lambda cobra por invocação e tempo de execução, Fargate cobra por recursos provisionados.
 
+### Como o Auto Scaling proporciona elasticidade
+
+- Escalabilidade automática: aumenta ou diminui o número de instâncias EC2 de acordo com métricas (CPU, memória, tráfego).
+
+- Resiliência: substitui instâncias com falha para manter disponibilidade.
+
+- Eficiência de custos: evita pagar por recursos ociosos, ajustando capacidade conforme necessário.
+
+- Integração com outros serviços: funciona com EC2, ECS, DynamoDB, Aurora e mais.
+
+O Auto Scaling da AWS é um recurso fundamental para garantir elasticidade, ou seja, a capacidade de ajustar automaticamente os recursos de computação conforme a demanda muda.
+
+🔐 O que significa elasticidade
+
+- Elasticidade é a habilidade de aumentar ou reduzir recursos de forma automática e dinâmica.
+
+- Permite que aplicações mantenham desempenho consistente sem desperdício de custos.
+
+- É um dos pilares da computação em nuvem.
+
+📊 Exemplos práticos
+
+Cenário | Elasticidade com Auto Scaling
+-- | --
+Aplicação web com picos de acesso | Escala horizontalmente adicionando instâncias EC2
+Banco de dados Aurora | Ajusta capacidade de leitura conforme número de consultas
+Fila de processamento de mensagens | Aumenta workers quando há acúmulo de mensagens
+E-commerce em datas sazonais | Escala para lidar com Black Friday e reduz após o evento
+
+🚨 Pontos de atenção
+
+- Definir métricas corretas (CPU, latência, throughput) para acionar o scaling.
+
+- Usar políticas de scaling bem configuradas para evitar oscilações excessivas.
+
+- Combinar com Elastic Load Balancer (ELB) para distribuir tráfego entre instâncias.
+
+### Finalidades principais dos balanceadores de carga
+
+Os balanceadores de carga (Load Balancers) na AWS — como o Elastic Load Balancing (ELB) — têm finalidades essenciais para garantir disponibilidade, escalabilidade e desempenho das aplicações.
+
+finalidade:
+
+Distribuição de tráfego:
+
+- Repartem requisições entre múltiplas instâncias EC2, containers ou outros recursos.
+
+Evitam sobrecarga em um único servidor.
+
+- Alta disponibilidade:
+
+   - Redirecionam tráfego automaticamente para instâncias saudáveis.
+
+   - Garantem que falhas em servidores não afetem o serviço.
+
+- Escalabilidade automática:
+
+   - Funcionam em conjunto com Auto Scaling, ajustando dinamicamente a capacidade.
+
+   - Permitem lidar com picos de tráfego sem intervenção manual.
+
+- Segurança:
+
+   - Integram-se com AWS WAF e Shield para proteção contra ataques.
+
+   - Suportam TLS/SSL para criptografia de tráfego.
+
+- Flexibilidade de protocolos:
+
+   - Suportam HTTP/HTTPS, TCP, UDP e gRPC.
+
+   - Podem balancear tráfego de aplicações web, APIs, jogos online e streaming.
+
+- Integração com múltiplas zonas de disponibilidade (AZs):
+
+   - Garantem resiliência distribuindo tráfego entre diferentes datacenters.
+
+📊 Tipos de balanceadores de carga na AWS
+
+Tipo | Finalidade | Exemplo de uso
+-- | -- | --
+Application Load Balancer (ALB) | Balanceamento em nível de aplicação (camada 7) | APIs REST, microsserviços, aplicações web
+Network Load Balancer (NLB) | Balanceamento em nível de rede (camada 4) | Tráfego TCP/UDP de baixa latência
+Gateway Load Balancer (GWLB) | Integração com appliances de segurança | Firewalls de terceiros, inspeção de tráfego
+Classic Load Balancer (CLB) | Balanceamento básico (camada 4/7) | Aplicações legadas
+
+🚨 Pontos de atenção
+
+- Escolher o tipo de load balancer depende do protocolo e da arquitetura da aplicação.
+
+- ALB é ideal para aplicações modernas baseadas em microsserviços.
+
+- NLB é indicado para tráfego de alta performance e baixa latência.
+
+- GWLB é usado quando há necessidade de inspeção profunda de pacotes.
+
 
 
 
