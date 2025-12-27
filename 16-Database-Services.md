@@ -1,0 +1,82 @@
+# Serviços de banco de dados da AWS
+
+### Bancos de dados hospedados no EC2
+
+Na AWS, você pode escolher entre hospedar seu próprio banco de dados em instâncias EC2 ou usar serviços de banco de dados gerenciados pela AWS (como Amazon RDS, Aurora, DynamoDB). A decisão depende de fatores como controle, manutenção, escalabilidade e custo.
+
+- Características:
+
+   - Você instala e gerencia o banco de dados (MySQL, PostgreSQL, Oracle, MongoDB etc.) diretamente em uma instância EC2.
+
+   - Total controle sobre configuração, versão, tuning e sistema operacional.
+
+- Vantagens:
+
+   - Flexibilidade máxima (qualquer engine, qualquer configuração).
+
+   - Possibilidade de usar bancos não suportados pelo RDS/AWS.
+
+- Desvantagens:
+
+   - Responsabilidade total pela manutenção: backups, patches, alta disponibilidade, replicação.
+
+   - Maior esforço operacional e risco de erros.
+
+- Uso adequado:
+
+   - Quando você precisa de customizações avançadas ou engines não suportadas pela AWS.
+
+   - Cenários de laboratório, testes específicos ou aplicações legadas.
+
+### Bancos de dados gerenciados pela AWS (RDS, Aurora, DynamoDB)
+
+- Características:
+
+   - Serviço gerenciado: AWS cuida de backups, patches, replicação e alta disponibilidade.
+
+   - Suporte a engines populares (MySQL, PostgreSQL, Oracle, SQL Server, MariaDB) e bancos nativos (Aurora, DynamoDB).
+
+- Vantagens:
+
+   - Menor esforço operacional.
+
+   - Escalabilidade automática (Aurora e DynamoDB).
+
+   - Alta disponibilidade integrada (Multi-AZ).
+
+   - Segurança integrada (IAM, KMS, VPC).
+
+- Desvantagens:
+
+   - Menor flexibilidade para customizações profundas.
+
+   - Custo pode ser maior em workloads muito específicos.
+
+- Uso adequado:
+
+   - Quando você precisa de alta disponibilidade, escalabilidade e menor esforço de manutenção.
+
+   - Aplicações modernas, ambientes de produção e workloads críticos.
+
+📊 Comparação prática
+
+Opção | Vantagens | Desvantagens | Uso adequado
+-- | -- | -- | --
+Banco no EC2 | Flexibilidade total, qualquer engine | Manutenção manual, maior risco | Customizações avançadas, engines não suportadas
+Banco gerenciado (RDS/Aurora/DynamoDB) | Menos manutenção, escalabilidade, alta disponibilidade | Menos flexibilidade | Produção, workloads críticos, apps modernas
+
+🚨 Pontos de atenção
+
+- Se o objetivo é reduzir esforço operacional e aumentar confiabilidade, prefira RDS/Aurora/DynamoDB.
+
+- Se você precisa de controle total ou engines não suportadas, use EC2.
+
+- Sempre considerar custos de operação vs custos de serviço gerenciado.
+
+
+
+
+
+
+
+
