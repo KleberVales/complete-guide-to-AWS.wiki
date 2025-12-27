@@ -1,48 +1,72 @@
-# Knowledge
+# Modelo de responsabilidade compartilhada da AWS
 
-## AWS Shared Responsibility Model
-- The AWS Shared Responsibility Model defines how security and compliance duties are divided between AWS and the customer.
-- AWS is responsible for **security of the cloud** (infrastructure, hardware, software, facilities).
-- Customers are responsible for **security in the cloud** (data, applications, configurations, access management).
-- Responsibilities vary depending on the type of service (IaaS, PaaS, SaaS).
+O modelo de responsabilidade compartilhada da AWS define como a segurança e a conformidade na nuvem são divididas entre a AWS e o cliente. A AWS é responsável pela segurança da nuvem (infraestrutura física e virtual), enquanto o cliente é responsável pela segurança na nuvem (configuração, dados e aplicações)
 
----
+**🌐 Como funciona o modelo**
 
-# Skills
+- Responsabilidade da AWS – “Segurança da nuvem”:
 
-## Components of the Shared Responsibility Model
-- **AWS responsibilities**: Protecting infrastructure, physical security, networking, hypervisors, and managed service layers.
-- **Customer responsibilities**: Managing data, identity, access, encryption, application security, and compliance.
-- **Shared responsibilities**: Some tasks are shared, such as patching, monitoring, and configuration depending on the service.
+   - Proteção da infraestrutura física (data centers, energia, refrigeração).
 
-## Customer Responsibilities
-- Configure access controls using **AWS IAM**.
-- Secure data through encryption (in transit and at rest).
-- Manage operating systems, applications, and firewall settings in IaaS services.
-- Apply compliance requirements relevant to their industry (e.g., HIPAA, GDPR).
-- Monitor usage and audit logs with **CloudTrail** and **CloudWatch**.
+   - Hardware, software, rede e camada de virtualização.
 
-## AWS Responsibilities
-- Maintain physical security of data centers.
-- Ensure redundancy, availability, and durability of infrastructure.
-- Provide secure networking, storage, and compute environments.
-- Patch and update managed services (e.g., RDS, DynamoDB).
-- Offer compliance certifications and documentation (e.g., ISO, SOC, PCI DSS).
+   - Operação e manutenção dos serviços básicos.
 
-## Shared Responsibilities
-- **Patch management**: AWS patches infrastructure; customers patch guest OS and applications.
-- **Configuration management**: AWS provides secure defaults; customers configure according to their needs.
-- **Monitoring**: AWS provides tools; customers must implement monitoring and alerting.
+- Responsabilidade do cliente – “Segurança na nuvem”:
 
-## Responsibility Changes by Service Type
-- **Amazon EC2 (IaaS)**:  
-  - AWS secures infrastructure.  
-  - Customer manages OS, applications, firewall, IAM, and data.  
-- **Amazon RDS (Managed Database Service)**:  
-  - AWS manages database software, patching, backups, and availability.  
-  - Customer manages database schema, data, IAM, and application-level security.  
-- **AWS Lambda (Serverless)**:  
-  - AWS manages infrastructure, runtime, scaling, and availability.  
-  - Customer manages code, IAM permissions, and data security.
+   - Configuração do sistema operacional convidado (patches, atualizações).
 
----
+   - Gerenciamento de identidades e acessos (IAM).
+
+   - Configuração de firewalls, grupos de segurança e criptografia de dados.
+
+   - Proteção e conformidade dos dados e aplicações hospedadas
+
+**🚨 Pontos de atenção**
+
+- O nível de responsabilidade do cliente varia conforme o serviço:
+
+   - Em EC2, o cliente gerencia o sistema operacional e aplicações.
+
+   - Em RDS, a AWS gerencia o banco de dados subjacente, mas o cliente cuida dos dados e acessos.
+
+- É essencial aplicar boas práticas de governança e segurança para evitar falhas de configuração.
+
+# Componentes do Modelo de responsabilidade compartilhada da AWS 
+
+O Modelo de Responsabilidade Compartilhada da AWS divide claramente quais aspectos da segurança e conformidade são responsabilidade da AWS e quais ficam a cargo do cliente. Ele é composto por dois grandes blocos: “Segurança da nuvem” (AWS) e “Segurança na nuvem” (cliente).
+
+**🌐 Componentes principais**
+
+- 🟦 Responsabilidade da AWS – Segurança da nuvem
+
+   A AWS garante a proteção da infraestrutura global que executa todos os serviços de nuvem:
+
+   - Infraestrutura física: data centers, energia, refrigeração, segurança física.
+
+   - Hardware e software básicos: servidores, armazenamento, rede.
+
+   - Camada de virtualização: hypervisores e sistemas que isolam ambientes.
+
+   - Serviços gerenciados: operação e manutenção de serviços como RDS, DynamoDB, S3.
+
+- 🟩 Responsabilidade do Cliente – Segurança na nuvem
+
+   O cliente é responsável por tudo que coloca e configura dentro da nuvem:
+
+   - Sistema operacional convidado: instalação, patches e atualizações.
+
+   - Configuração de rede: grupos de segurança, firewalls, regras de acesso.
+
+   - Gerenciamento de identidade e acesso (IAM): usuários, permissões, autenticação.
+
+   - Dados e aplicações: criptografia, backup, conformidade regulatória.
+
+   - Configuração de serviços: definir políticas de bucket S3, roles de Lambda, etc.
+
+
+
+
+
+
+
