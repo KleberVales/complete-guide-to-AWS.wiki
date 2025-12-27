@@ -52,6 +52,32 @@ Na análise econômica e financeira, custos fixos e custos variáveis têm funç
 
    - Influenciam diretamente o ponto de equilíbrio (break-even).
 
+**⚙️ Custos Variáveis**
+
+- Definição: São aqueles que variam proporcionalmente ao nível de produção ou vendas.
+
+- Função: Ajustam-se conforme a atividade da empresa.
+
+- Exemplos: matéria-prima, comissões de vendas, embalagens, energia usada na produção.
+
+- Impacto:
+
+   - Crescem ou diminuem conforme a produção.
+
+   - Permitem maior flexibilidade, pois só existem quando há atividade.
+
+**📊 Comparação rápida**
+
+Aspecto | Custos Fixos | Custos Variáveis
+-- | -- | --
+Comportamento | Constantes | Proporcionais à produção
+Função | Sustentar a estrutura | Ajustar ao volume produzido
+Exemplo | Aluguel, salários | Matéria-prima, comissões
+Impacto no preço | Diluição conforme aumenta produção | Afeta diretamente o custo unitário
+Risco | Maior em baixa produção | Menor, pois acompanham a demanda
+
+
+
 
 
 
