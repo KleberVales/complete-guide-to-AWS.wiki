@@ -10,7 +10,7 @@ Na AWS, conformidade significa atender a requisitos legais e regulatórios (como
 
 - Função do cliente: A AWS garante a conformidade da infraestrutura, mas o cliente deve configurar seus workloads de forma a atender às normas aplicáveis.
 
-**🌐 Onde encontrar informações de conformidade na AWS**
+## 🌐 Onde encontrar informações de conformidade na AWS
 
 Na AWS, informações sobre conformidade estão centralizadas em serviços e portais que ajudam clientes a entender e atender requisitos regulatórios. O principal deles é o AWS Artifact, mas existem outros recursos complementares.
 
