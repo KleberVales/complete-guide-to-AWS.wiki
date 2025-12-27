@@ -78,6 +78,10 @@ Além dos serviços nativos de segurança da AWS, é importante compreender que 
 
 - Garantir que o produto esteja em conformidade com requisitos regulatórios da sua organização.
 
+### Serviços da AWS para identificar problemas de segurança
+
+A AWS fornece diversos serviços de segurança que ajudam a identificar problemas de configuração, vulnerabilidades e riscos em tempo real. O AWS Trusted Advisor é um dos mais conhecidos, mas existem outros que trabalham em conjunto para dar visibilidade e reforçar a proteção.
+
 # Documentação relacionada à segurança que a AWS fornece 
 
 ### Onde encontrar informações de segurança da AWS
