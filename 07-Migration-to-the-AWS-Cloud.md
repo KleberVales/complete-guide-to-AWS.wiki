@@ -66,5 +66,13 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
    - Exemplo: Migrar banco de dados para Amazon RDS em vez de manter em VM.
 
+- Repurchase:  
+
+   Substituir a aplicação atual por uma solução SaaS na nuvem.
+
+   - Benefício: Reduz manutenção e custo de operação.
+
+   - Exemplo: Migrar CRM interno para Salesforce ou Dynamics 365.
+
 
 
