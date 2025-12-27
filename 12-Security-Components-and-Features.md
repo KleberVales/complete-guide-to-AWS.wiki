@@ -1,47 +1,39 @@
-# Knowledge
+# Recursos de segurança que a AWS fornece 
 
-## AWS Security Resources
-- **AWS WAF (Web Application Firewall)**: Protects applications from common web exploits (e.g., SQL injection, XSS).
-- **AWS Shield**: Provides DDoS protection (Standard included by default, Advanced for enhanced protection).
-- **AWS Firewall Manager**: Centralized management of firewall rules across multiple accounts and applications.
-- **Amazon GuardDuty**: Intelligent threat detection and continuous monitoring for malicious activity.
-- **Amazon Inspector**: Automated vulnerability management and security assessment.
-- **AWS Security Hub**: Centralized view of security alerts and compliance status across AWS accounts.
+### Principais serviços de segurança da AWS
 
-## AWS Security Documentation
-- **AWS Knowledge Center**: FAQs and troubleshooting guides for AWS services.
-- **AWS Security Center**: Central hub for AWS security best practices and resources.
-- **AWS Security Blog**: Updates, insights, and best practices from AWS security experts.
-- **AWS Whitepapers**: Detailed technical documents on security, compliance, and governance.
+A AWS oferece diversos recursos e serviços de segurança que ajudam a proteger aplicações, dados e infraestrutura contra ameaças, além de facilitar a governança e conformidade. Vamos detalhar os principais que você citou:
 
----
+- AWS WAF (Web Application Firewall)
 
-# Skills
+   - Protege aplicações web contra ataques comuns, como SQL injection e Cross-Site Scripting (XSS).
 
-## Describe AWS Security Services
-- **AWS WAF**: Blocks malicious traffic at the application layer.
-- **AWS Firewall Manager**: Simplifies management of WAF rules and security policies across accounts.
-- **AWS Shield**: Protects against DDoS attacks with automatic detection and mitigation.
-- **Amazon GuardDuty**: Detects anomalies, compromised accounts, and unauthorized access attempts.
-- **Amazon Inspector**: Scans workloads for vulnerabilities and compliance issues.
-- **AWS Security Hub**: Aggregates findings from multiple security services into a single dashboard.
+   - Permite criar regras personalizadas para bloquear tráfego malicioso.
 
-## Third-Party Security Products in AWS Marketplace
-- AWS Marketplace offers security solutions from vendors such as Palo Alto Networks, Trend Micro, and Splunk.
-- Customers can integrate third-party tools for advanced monitoring, intrusion detection, and compliance.
-- **Skill**: Recognize that AWS Marketplace extends security capabilities beyond native AWS services.
+   - Integra-se com CloudFront, Application Load Balancer (ALB) e API Gateway.
 
-## Identify Where AWS Security Information is Available
-- **AWS Knowledge Center**: Provides answers to common security-related questions.
-- **AWS Security Center**: Centralized resource for AWS security documentation.
-- **AWS Security Blog**: Regular updates on new features, vulnerabilities, and best practices.
-- **Skill**: Locate and leverage official AWS resources for security guidance.
+- AWS Firewall Manager
 
-## Using AWS Services to Identify Security Issues
-- **AWS Trusted Advisor**: Provides recommendations for security, performance, and cost optimization.
-- **Amazon CloudWatch**: Monitors metrics and logs for anomalies.
-- **AWS CloudTrail**: Records API calls for auditing and forensic analysis.
-- **AWS Config**: Tracks configuration changes and compliance status.
-- **Skill**: Use these services to proactively identify and remediate security risks.
+   - Serviço centralizado para gerenciar políticas de segurança em múltiplas contas e recursos.
 
----
+   - Facilita a aplicação consistente de regras do AWS WAF e do AWS Shield.
+
+   - Útil em ambientes com várias contas AWS (multi-account).
+
+- AWS Shield
+
+   - Protege contra ataques DDoS (Distributed Denial of Service).
+
+   - Shield Standard: proteção automática e gratuita para todos os clientes.
+
+   - Shield Advanced: proteção avançada com relatórios detalhados, mitigação personalizada e suporte 24/7.
+
+- Amazon GuardDuty
+
+   - Serviço de detecção de ameaças baseado em machine learning.
+
+   - Analisa logs do CloudTrail, VPC Flow Logs e DNS para identificar comportamentos suspeitos.
+
+   - Exemplo: detectar credenciais comprometidas ou tráfego malicioso.
+
+
