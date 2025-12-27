@@ -78,6 +78,12 @@ Além dos serviços nativos de segurança da AWS, é importante compreender que 
 
 - Garantir que o produto esteja em conformidade com requisitos regulatórios da sua organização.
 
+# Documentação relacionada à segurança que a AWS fornece 
+
+### Onde encontrar informações de segurança da AWS
+
+A AWS disponibiliza informações de segurança em diversos canais oficiais, que ajudam clientes a entender boas práticas, serviços e atualizações.
+
 
 
 
