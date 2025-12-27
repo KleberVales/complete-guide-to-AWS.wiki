@@ -272,5 +272,59 @@ Na AWS, os sistemas de arquivos em cache são usados para integrar ambientes on-
 
 - Usar ciclo de vida junto com Intelligent-Tiering pode maximizar economia sem perder acessibilidade.
 
+### Casos de uso do AWS Backup
+
+O AWS Backup é um serviço totalmente gerenciado que centraliza e automatiza o backup de dados em diversos serviços da AWS e ambientes híbridos. Ele garante proteção, conformidade e recuperação de dados de forma simples e escalável.
+
+- Proteção de dados críticos
+
+   - Automatiza backups de serviços como Amazon EBS, RDS, DynamoDB, EFS, FSx e S3.
+
+   - Uso: garantir que dados essenciais estejam sempre disponíveis em caso de falhas.
+
+- Conformidade regulatória
+
+   - Permite definir políticas de retenção e criptografia para atender normas como GDPR, HIPAA ou LGPD.
+
+   - Uso: empresas que precisam provar conformidade em auditorias.
+
+- Recuperação de desastres (Disaster Recovery)
+
+   - Facilita a restauração rápida de dados em diferentes regiões da AWS.
+
+   - Uso: manter continuidade de negócios em caso de falhas de infraestrutura.
+
+- Gestão centralizada de backups
+
+   - Consolida políticas e monitoramento em um único painel.
+
+   - Uso: ambientes com múltiplos serviços e contas AWS.
+
+- Ambientes híbridos
+
+   - Integra com AWS Storage Gateway para proteger dados locais junto com os da nuvem.
+
+   - Uso: empresas que ainda mantêm parte da infraestrutura on-premises.
+
+- Automação e escalabilidade
+
+   - Criação de planos de backup com agendamento automático.
+
+   - Uso: reduzir esforço manual e risco de erro humano.
+
+🚨 Pontos de atenção
+
+- Backups podem ser regionais ou cross-region, dependendo da estratégia de resiliência.
+
+- É importante definir políticas de retenção alinhadas a requisitos legais e de negócio.
+
+- Custos variam conforme volume de dados e frequência de backup.
+
+
+
+
+
+
+
 
 
