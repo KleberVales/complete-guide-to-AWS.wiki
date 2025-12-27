@@ -82,6 +82,56 @@ Além dos serviços nativos de segurança da AWS, é importante compreender que 
 
 A AWS fornece diversos serviços de segurança que ajudam a identificar problemas de configuração, vulnerabilidades e riscos em tempo real. O AWS Trusted Advisor é um dos mais conhecidos, mas existem outros que trabalham em conjunto para dar visibilidade e reforçar a proteção.
 
+- AWS Trusted Advisor
+
+   - Faz verificações automáticas em sua conta.
+
+   - Identifica configurações inseguras (ex.: buckets S3 públicos, portas abertas em Security Groups).
+
+   - Aponta boas práticas de segurança, otimização de custos e desempenho.
+
+   - Exemplo: alerta se a conta raiz não tem MFA habilitado.
+
+- Amazon GuardDuty
+
+   - Serviço de detecção de ameaças baseado em machine learning.
+
+   - Analisa logs (CloudTrail, VPC Flow Logs, DNS) para identificar comportamentos suspeitos.
+
+   - Exemplo: detectar credenciais comprometidas ou tráfego malicioso.
+
+- AWS Security Hub
+
+   - Centraliza achados de segurança de vários serviços (Trusted Advisor, GuardDuty, Inspector, Config).
+
+   - Fornece um painel único para monitorar conformidade e riscos.
+
+   - Exemplo: relatório consolidado de falhas de segurança em múltiplas contas.
+
+- Amazon Inspector
+
+   - Avalia vulnerabilidades em instâncias EC2, containers e funções Lambda.
+
+   - Identifica pacotes desatualizados e falhas de configuração.
+
+   - Exemplo: alerta sobre CVEs críticos em servidores EC2.
+
+- AWS Config
+
+   - Monitora e avalia configurações de recursos.
+
+   - Permite criar regras de conformidade (ex.: todos os buckets devem estar criptografados).
+
+   - Exemplo: alerta se um bucket S3 foi criado sem criptografia.
+
+**🚨 Pontos de atenção**
+
+- Esses serviços funcionam melhor em conjunto, formando uma estratégia de defesa em profundidade.
+
+- O Trusted Advisor é ótimo para verificações rápidas de configuração, mas não substitui detecção contínua de ameaças (GuardDuty) ou auditoria de conformidade (Config).
+
+- O Security Hub é o ponto central para consolidar tudo e facilitar a resposta a incidentes.
+
 # Documentação relacionada à segurança que a AWS fornece 
 
 ### Onde encontrar informações de segurança da AWS
