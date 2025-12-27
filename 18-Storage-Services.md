@@ -154,6 +154,46 @@ O Amazon S3 oferece diferentes storage classes para equilibrar custo, desempenho
 
 - Sempre considerar custo vs performance: EBS oferece flexibilidade, enquanto Instance Store oferece velocidade bruta.
 
+### Serviços de arquivos na AWS
+
+Na AWS, os serviços de arquivos são voltados para cenários em que aplicações precisam acessar dados em formato de sistema de arquivos (arquivos e diretórios), em vez de objetos (S3) ou blocos (EBS). Os principais são o Amazon Elastic File System (EFS) e o Amazon FSx.
+
+- Amazon Elastic File System (EFS)
+
+   - Sistema de arquivos NFS (Network File System) totalmente gerenciado.
+
+   - Escala automaticamente conforme o volume de dados cresce.
+
+   - Permite acesso simultâneo de múltiplas instâncias EC2.
+
+   - Uso adequado: aplicações que precisam de compartilhamento de arquivos em tempo real, como ambientes de desenvolvimento, CMS ou aplicações web.
+
+- Amazon FSx
+
+   - Serviço de arquivos otimizado para workloads específicos.
+
+   - Oferece diferentes variantes:
+
+      - FSx for Windows File Server → compatível com SMB, ideal para aplicações que exigem integração com Windows.
+
+      - FSx for Lustre → sistema de arquivos de alta performance, usado em HPC (High Performance Computing), machine learning e big data.
+
+      - FSx for NetApp ONTAP → compatível com ONTAP, ideal para ambientes híbridos e integração com datacenters.
+
+      - FSx for OpenZFS → baseado em ZFS, indicado para workloads que exigem snapshots e replicação avançada.
+
+   - Uso adequado: quando há necessidade de compatibilidade com sistemas de arquivos específicos ou workloads de alta performance.
+
+🚨 Pontos de atenção
+
+- EFS é simples e escalável, mas voltado para ambientes Linux.
+
+- FSx oferece flexibilidade para workloads específicos (Windows, HPC, híbridos).
+
+- Sempre considerar compatibilidade com protocolos (NFS, SMB, Lustre, ONTAP, ZFS) antes da escolha.
+
+- Custos variam conforme tipo de FSx e volume de dados.
+
 
 
 
