@@ -152,6 +152,51 @@ Na adoção da nuvem, especialmente na AWS, entender as estratégias de licencia
 
       - Menor flexibilidade em negociações de preço.
 
+# Compreensão do conceito de dimensionamento correto 
+
+O dimensionamento correto (right sizing) é um conceito essencial na gestão de recursos de TI, especialmente em ambientes de nuvem como a AWS. Ele significa ajustar a capacidade de infraestrutura (servidores, bancos de dados, armazenamento, rede) para que esteja adequada à demanda real, evitando tanto excesso quanto falta de recursos.
+
+**🌐 O que é dimensionamento correto**
+
+- Definição: Garantir que cada recurso de TI esteja configurado no tamanho certo para atender às necessidades de desempenho, sem desperdício.
+
+- Objetivo: Equilibrar custo e performance, evitando pagar por capacidade ociosa ou sofrer com gargalos.
+
+**⚙️ Benefícios do dimensionamento correto**
+
+- Redução de custos: Evita gastos desnecessários com recursos superdimensionados.
+
+- Melhor desempenho: Garante que aplicações tenham a capacidade necessária para funcionar sem lentidão.
+
+- Eficiência operacional: Simplifica a gestão e aumenta a produtividade da equipe de TI.
+
+- Sustentabilidade: Menos desperdício de energia e recursos, alinhando-se a práticas de TI verde.
+
+**📊 Exemplos práticos**
+
+- Na nuvem AWS:
+
+   - Migrar uma instância EC2 de tipo m5.4xlarge para m5.large se o uso médio de CPU for baixo.
+
+   - Ajustar volumes de armazenamento EBS para reduzir espaço ocioso.
+
+   - Usar Auto Scaling para aumentar ou reduzir capacidade automaticamente conforme a demanda.
+
+- On-premises:
+
+   - Evitar comprar servidores muito potentes para cargas pequenas.
+
+   - Consolidar workloads em menos máquinas físicas para reduzir custos de energia.
+
+**🚨 Pontos de atenção**
+
+- O dimensionamento correto não é estático: deve ser reavaliado continuamente conforme a demanda muda.
+
+- Ferramentas como AWS Trusted Advisor e Cost Explorer ajudam a identificar recursos subutilizados.
+
+- Em ambientes críticos, é melhor superdimensionar levemente para garantir disponibilidade, mas sem exageros.
+
+
 
 
 
