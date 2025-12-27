@@ -1,0 +1,109 @@
+# Serviços de armazenamento da AWS 
+
+### Usos principais do armazenamento de objetos
+
+O armazenamento de objetos (na AWS, representado principalmente pelo Amazon S3) é um modelo voltado para guardar grandes volumes de dados não estruturados, acessados via API ou URL, sem a necessidade de sistemas de arquivos tradicionais.
+
+- Armazenamento de mídia
+
+   - Fotos, vídeos, áudios e documentos.
+
+   - Exemplo: sites de streaming ou bibliotecas digitais.
+
+- Backups e recuperação de desastres
+
+   - Guardar cópias de segurança de sistemas e bancos de dados.
+
+   - Exemplo: snapshots de aplicações críticas.
+
+- Big Data e análise
+
+   - Repositório central para dados brutos que serão processados por ferramentas como Athena, EMR ou Redshift Spectrum.
+
+- Arquivamento de longo prazo
+
+   - Dados raramente acessados, mas que precisam ser preservados.
+
+   - Exemplo: logs históricos, registros médicos, dados financeiros.
+
+- Distribuição de conteúdo
+
+   - Integração com Amazon CloudFront para entregar arquivos globalmente com baixa latência.
+
+   - Exemplo: sites que servem imagens e vídeos para usuários em diferentes regiões.
+
+- Aplicações modernas (serverless e web)
+
+   - Hospedagem de sites estáticos diretamente no S3.
+
+   - Exemplo: páginas HTML, CSS e JavaScript sem necessidade de servidor.
+
+🚨 Pontos de atenção
+
+- Armazenamento de objetos não é ideal para bancos de dados transacionais (use RDS ou DynamoDB).
+
+- É altamente escalável, mas acessado via API/HTTP, não como sistema de arquivos tradicional.
+
+- Classes de armazenamento (Standard, Intelligent-Tiering, Glacier) ajudam a otimizar custos conforme o padrão de acesso.
+
+### Principais storage classes do Amazon S3
+
+O Amazon S3 oferece diferentes storage classes para equilibrar custo, desempenho e durabilidade de acordo com o padrão de acesso aos dados. Reconhecer essas diferenças é essencial para otimizar custos sem comprometer disponibilidade.
+
+- S3 Standard
+
+   - Alta durabilidade (99,999999999%) e disponibilidade.
+
+   - Ideal para dados acessados com frequência.
+
+   - Uso: sites, aplicações críticas, conteúdo dinâmico.
+
+- S3 Intelligent-Tiering
+
+   - Move automaticamente objetos entre camadas de acesso frequente e infrequente.
+
+   - Sem impacto de desempenho ou custo de recuperação.
+
+   - Uso: dados com padrões de acesso imprevisíveis.
+
+- S3 Standard-IA (Infrequent Access)
+
+   - Menor custo de armazenamento, mas taxa para recuperação.
+
+   - Ideal para dados acessados ocasionalmente, mas que precisam estar disponíveis rapidamente.
+
+   - Uso: backups, logs históricos.
+
+- S3 One Zone-IA
+
+   - Similar ao Standard-IA, mas armazenado em uma única zona de disponibilidade.
+
+   - Mais barato, porém menos resiliente.
+
+   - Uso: dados secundários ou facilmente reconstituíveis.
+
+- S3 Glacier Instant Retrieval
+
+   - Baixo custo com recuperação em milissegundos.
+
+   - Uso: arquivamento que ainda exige acesso rápido (ex.: registros médicos).
+
+- S3 Glacier Flexible Retrieval
+
+   - Recuperação em minutos ou horas.
+
+   - Muito barato para arquivamento de longo prazo.
+
+   - Uso: dados raramente acessados, mas que podem esperar para serem recuperados.
+
+- S3 Glacier Deep Archive
+
+   - Opção mais barata de todas.
+
+   - Recuperação em horas (até 12h).
+
+   - Uso: arquivamento de longo prazo (ex.: dados fiscais, históricos).
+
+
+
+
