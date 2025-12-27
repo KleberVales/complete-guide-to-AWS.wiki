@@ -34,6 +34,31 @@ O Gerenciamento de Identidade e Acesso (IAM) na AWS é um dos pilares da seguran
 
    - Suporte a AWS Single Sign-On (SSO) e integração com Active Directory.
 
+### O que é o AWS IAM Identity Center
+
+O AWS IAM Identity Center (antigo AWS Single Sign-On) é o serviço recomendado para gerenciar identidades e acessos de forma centralizada, oferecendo login único (SSO) para múltiplas contas AWS e aplicações corporativas.
+
+- É o sucessor do AWS Single Sign-On (SSO).
+
+- Permite conectar uma fonte de identidade corporativa (ex.: Active Directory, Okta, Azure AD).
+
+- Oferece um portal de acesso unificado para que usuários encontrem todas as contas e aplicações atribuídas.
+
+- Garante uma experiência consistente e segura para toda a força de trabalho.
+
+**Principais funcionalidades**
+
+- Gerenciamento centralizado de acesso: Definir permissões e políticas em um só lugar.
+
+- Single Sign-On (SSO): Usuários fazem login uma vez e acessam múltiplas contas e apps.
+
+- Integração com provedores externos: Suporte a SAML 2.0 e SCIM para sincronização de usuários.
+
+- Permission sets: Criar conjuntos de permissões reutilizáveis para diferentes perfis de usuários.
+
+- Auditoria e conformidade: Integração com CloudTrail para rastrear acessos e atividades.
+
+
 # Importância de proteger a conta de usuário-raiz da AWS 
 
 A conta de usuário-raiz da AWS é a mais poderosa dentro de um ambiente AWS, e por isso precisa de proteção máxima. Ela é criada automaticamente quando você abre sua conta e possui permissões irrestritas sobre todos os recursos e serviços.
