@@ -38,6 +38,64 @@ Os principais componentes de uma Amazon VPC (Virtual Private Cloud) incluem sub-
 
    - Oferecem controle adicional sobre tráfego permitido ou negado.
 
+- Peering de VPC:
+
+   - Conecta duas VPCs para que possam se comunicar como se estivessem na mesma rede.
+
+- Endpoints de VPC:
+
+   - Permitem acesso privado a serviços da AWS (como S3 ou DynamoDB) sem passar pela internet.
+
+🚨 Pontos de atenção
+
+- Sub-redes públicas devem ser usadas apenas para recursos que precisam ser acessíveis externamente.
+
+- Sub-redes privadas + NAT Gateway são recomendadas para instâncias que precisam acessar a internet sem ficarem expostas.
+
+- Security Groups são stateful (lembram conexões), enquanto NACLs são stateless (precisam de regras explícitas).
+
+- Sempre aplicar o princípio de menor privilégio nas regras de segurança.
+
+### Componentes de segurança em uma VPC
+
+A segurança em uma VPC (Virtual Private Cloud) é garantida por mecanismos como grupos de segurança, ACLs de rede e serviços adicionais como o Amazon Inspector, que juntos controlam tráfego, protegem instâncias e identificam vulnerabilidades.
+
+- Grupos de segurança:
+
+   - Funcionam como firewalls virtuais em nível de instância.
+
+   - Controlam tráfego de entrada e saída com base em portas, protocolos e origens.
+
+   - São stateful: se uma conexão é permitida de entrada, a resposta de saída é automaticamente permitida.
+
+- ACLs de rede (Network Access Control Lists):
+
+   - Funcionam como firewalls em nível de sub-rede.
+
+   - São stateless: cada regra de entrada e saída deve ser configurada separadamente.
+
+   - Úteis para aplicar regras mais amplas de segurança em toda a sub-rede.
+
+- Amazon Inspector:
+
+   - Serviço de avaliação de vulnerabilidades.
+
+   - Analisa instâncias EC2, containers e funções Lambda para identificar falhas de segurança.
+
+   - Integra-se com Security Hub para consolidar achados e facilitar resposta a incidentes.
+
+🚨 Pontos de atenção
+
+- Grupos de segurança são recomendados para controle refinado de instâncias.
+
+- ACLs de rede complementam a proteção em nível de sub-rede.
+
+- Amazon Inspector ajuda a identificar vulnerabilidades que não seriam detectadas apenas com regras de firewall.
+
+- Melhor prática: usar camadas de segurança combinadas (defesa em profundidade).
+
+
+
 
 
 
