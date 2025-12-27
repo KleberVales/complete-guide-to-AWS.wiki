@@ -74,5 +74,13 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
 
    - Exemplo: Migrar CRM interno para Salesforce ou Dynamics 365.
 
+- Refactor / Re-architect:  
+
+   Redesenhar a aplicação para aproveitar ao máximo os serviços nativos da nuvem.
+
+   - Benefício: Escalabilidade, inovação e eficiência.
+
+   - Exemplo: Transformar um monólito em microsserviços usando AWS Lambda e containers.
+
 
 
