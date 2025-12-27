@@ -54,9 +54,9 @@ A AWS recomenda um conjunto de estratégias de migração para a nuvem, conhecid
  
 Migrar aplicações para a nuvem sem grandes mudanças.
 
-       - Benefício: Rápido e simples.
+   * Benefício: Rápido e simples.
 
-       - Exemplo: Mover servidores de um data center para instâncias EC2.
+   * Exemplo: Mover servidores de um data center para instâncias EC2.
 
 
 
