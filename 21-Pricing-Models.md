@@ -67,7 +67,57 @@ Reserva de capacidade | Workloads críticos | Garantia de disponibilidade
 - Use reserva de capacidade apenas quando a disponibilidade imediata for crítica.
 
 
-### Descrição da flexibilidade das instâncias reservadas 
+### Tipos de flexibilidade em instâncias reservadas
+
+As instâncias reservadas (Reserved Instances – RIs) da AWS oferecem descontos significativos em troca de um compromisso de uso por 1 ou 3 anos. Sua flexibilidade depende do tipo de RI escolhido: algumas permitem mudar tamanho dentro da mesma família de instância ou converter para outros tipos, enquanto outras são fixas.
+
+- Flexibilidade de tamanho (Size Flexibility)
+
+   - Disponível para RIs regionais.
+
+   - Permite que o desconto seja aplicado a diferentes tamanhos dentro da mesma família de instância (ex.: uma RI para m5.large pode ser usada em m5.xlarge).
+
+   - Uso adequado: quando há variação na carga de trabalho, mas dentro da mesma família.
+
+   - Fonte: AWS re:Post.
+
+- Flexibilidade regional (Regional Benefit)
+
+   - RIs regionais não ficam presas a uma zona de disponibilidade específica.
+
+   - O desconto pode ser aplicado a qualquer instância dentro da região escolhida.
+
+   - Uso adequado: quando você precisa de escalabilidade em diferentes AZs sem perder o benefício.
+
+   - Fonte: AWS re:Post. 
+
+- Instâncias reservadas conversíveis (Convertible RIs)
+
+   - Permitem trocar a RI por outra de configuração diferente (tipo de instância, família, sistema operacional).
+
+   - Mantêm o compromisso de prazo, mas oferecem maior adaptabilidade.
+
+   - Uso adequado: quando há incerteza sobre o tipo de instância ideal a longo prazo.
+
+   - Fonte: AWS Docs.
+
+- Instâncias reservadas padrão (Standard RIs)
+
+   - Oferecem maior desconto, mas menos flexibilidade.
+
+   - Fixas em tipo, família e região escolhida.
+
+   - Uso adequado: workloads estáveis e previsíveis.
+
+   - Fonte: AWS Docs.
+
+🚨 Pontos de atenção
+
+- Savings Plans são hoje recomendados pela AWS como alternativa mais flexível que RIs, pois aplicam descontos automaticamente em EC2, Fargate e Lambda.
+
+- A escolha entre Standard e Convertible RIs depende do equilíbrio entre economia máxima e flexibilidade futura.
+
+- Sempre avaliar workloads: se forem estáveis, Standard RIs são melhores; se houver incerteza, Convertible RIs ou Savings Plans são mais seguros.
 
 ### Descrição do comportamento das instâncias reservadas no AWS Organizations
 
