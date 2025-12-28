@@ -45,9 +45,36 @@ Kendra | Busca inteligente | Pesquisa em documentos corporativos
 - Melhor prática: combinar serviços — por exemplo, usar Lex + Kendra para criar chatbots que respondem com base em documentos internos, treinados e gerenciados via SageMaker.
 
 
-
-
 # Serviços de analytics da AWS
+
+A AWS oferece um conjunto robusto de serviços de data analytics que permitem coletar, processar, analisar e visualizar dados em escala. Cada serviço atende a uma etapa diferente do ciclo de análise de dados.
+
+### Principais serviços de Data Analytics da AWS
+
+- Amazon Athena
+
+   - Serviço de consulta interativa.
+
+   - Permite executar SQL diretamente sobre dados armazenados no Amazon S3.
+
+   - Uso adequado: análise rápida sem necessidade de ETL ou infraestrutura de banco de dados.
+
+- Amazon Kinesis
+
+   - Plataforma para processamento de dados em tempo real (streaming).
+
+   - Permite coletar, processar e analisar fluxos de dados de IoT, logs, cliques em sites, etc.
+
+   - Uso adequado: monitoramento em tempo real, dashboards de eventos, análise de logs contínuos.
+
+
+
+
+
+
+
+
+
 
 
 
