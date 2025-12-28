@@ -337,6 +337,31 @@ O principal serviço de IoT da AWS é o AWS IoT Core, que conecta dispositivos �
    - Ideal para fábricas e ambientes de produção.
 
 
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+IoT Core | Conexão segura de dispositivos | Sensores, dispositivos inteligentes
+Device Management | Gerenciamento de frotas | Escalabilidade e controle remoto
+Greengrass | Processamento local | Edge computing e offline
+IoT Analytics | Análise de dados IoT | Insights e ML
+Device Defender | Segurança IoT | Proteção contra ataques
+SiteWise | Dados industriais | Monitoramento de fábricas
+
+🚨 Pontos de atenção
+
+- IoT Core é o ponto de entrada para conectar dispositivos.
+
+- Greengrass é essencial para cenários de edge computing.
+
+- Device Defender garante segurança, que é crítica em IoT.
+
+- SiteWise atende indústrias que precisam monitorar equipamentos em tempo real.
+
+
+
+
+
  
 
 
