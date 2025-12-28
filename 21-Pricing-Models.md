@@ -172,7 +172,53 @@ No AWS Organizations, as instâncias reservadas (RIs) funcionam como um benefíc
 
 # Opções e níveis de armazenamento
 
-### Compreensão dos custos de transferência de dados recebidos e dos custos de transferência de dados enviados (por exemplo, de uma Região para outra ou
-dentro da mesma Região)
+### Custos de transferência de dados na AWS
+
+Na AWS, dados recebidos (data in) geralmente não têm custo, enquanto dados enviados (data out) são cobrados. O preço varia conforme o destino: dentro da mesma região, entre zonas de disponibilidade, entre regiões ou para a internet.
+
+- Dados recebidos (Data In)
+
+   - Normalmente gratuitos quando entram na AWS (ex.: upload para S3 ou tráfego de entrada em EC2).
+
+   - Exceções podem existir em serviços específicos, mas em geral não há cobrança.
+
+   - dados recebidos são ideais para migração ou ingestão de grandes volumes sem custo adicional.
+
+- Dados enviados (Data Out)
+
+   - Para a internet: cobrados por GB, variando conforme a região e o volume.
+
+   - Entre zonas de disponibilidade (AZs) na mesma região: há custo, pois é considerado tráfego de rede interno.
+
+   - Dentro da mesma AZ: geralmente gratuito.
+
+   - Entre regiões (inter-region): cobrado por GB, com valores diferentes dependendo das regiões envolvidas.
+
+   - dados enviados são o principal fator de custo em workloads distribuídos.
+
+📊 Comparação prática
+
+Cenário | Custos típicos | Observação
+-- | -- | --
+Entrada de dados (Data In) | Geralmente gratuito | Upload para S3, tráfego de entrada em EC2
+Saída para internet | Cobrado por GB | Varia por região e volume
+Entre AZs na mesma região | Cobrado | Considerado tráfego interno
+Dentro da mesma AZ | Gratuito | Comunicação local
+Entre regiões (inter-region) | Cobrado por GB | Preço depende das regiões envolvidas
+
+🚨 Pontos de atenção
+
+- Custos de saída podem representar uma parte significativa da fatura AWS.
+
+- Arquiteturas multi-região aumentam custos de rede; avaliar se a redundância justifica.
+
+- Entre AZs: mesmo dentro da mesma região, há cobrança — importante para arquiteturas de alta disponibilidade.
+
+- Ferramentas como AWS Cost Explorer e Trusted Advisor ajudam a monitorar e otimizar esses custos.
+
+- Estratégias de mitigação incluem CloudFront (CDN) para reduzir saída direta, peering de VPC e planejamento de localização de workloads
+
+
+
 
 ### Compreensão das opções de preços das várias opções e dos vários níveis de armazenamento
