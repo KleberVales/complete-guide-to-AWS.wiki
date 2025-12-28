@@ -47,12 +47,45 @@ SQS | Fila de mensagens | Processamento assíncrono e desacoplamento de sistemas
 - Muitas vezes, eles são usados juntos: por exemplo, SNS publica mensagens → SQS recebe para processamento → EventBridge dispara eventos para automação.
 
 
+# Serviços de aplicações empresariais
 
+Na AWS, os serviços de aplicações empresariais como Amazon Connect e Amazon Simple Email Service (SES) são voltados para comunicação corporativa, oferecendo soluções de atendimento ao cliente e envio de e-mails em escala.
 
+- Amazon Connect
 
+   - Serviço de contact center na nuvem totalmente gerenciado.
 
+   - Permite criar e operar call centers com suporte a voz, chat e integração com outros serviços AWS.
 
-# Serviços de aplicações empresariais do Amazon Connect e do Amazon Simple Email Service (Amazon SES) 
+   - Recursos: roteamento inteligente de chamadas, gravação, relatórios em tempo real, integração com CRM.
+
+   - Uso adequado: atendimento ao cliente, suporte técnico, help desks, campanhas de vendas.
+
+- Amazon Simple Email Service (SES)
+
+   - Serviço de envio e recebimento de e-mails em escala.
+
+   - Oferece alta capacidade de entrega (deliverability) e integração com aplicações.
+
+   - Recursos: envio transacional (ex.: confirmações de pedidos), marketing (newsletters), relatórios de métricas (taxa de abertura, rejeição, spam).
+
+   - Uso adequado: comunicação com clientes, notificações automáticas, campanhas de marketing digital. 
+
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+Amazon Connect | Contact center na nuvem | Atendimento ao cliente via voz e chat
+Amazon SES | E-mail em escala | Notificações, marketing, e-mails transacionais
+
+🚨 Pontos de atenção
+
+- Amazon Connect reduz custos e complexidade de manter infraestrutura de call center físico.
+
+- Amazon SES é altamente escalável, mas exige boas práticas de reputação de envio para evitar bloqueios.
+
+- Ambos podem ser integrados com outros serviços AWS (ex.: Lambda, DynamoDB, S3) para criar soluções completas de comunicação.
+
 
 # Serviços de capacitação de clientes (por exemplo, AWS Support) 
 
