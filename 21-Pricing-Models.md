@@ -221,4 +221,78 @@ Entre regiões (inter-region) | Cobrado por GB | Preço depende das regiões env
 
 
 
-### Compreensão das opções de preços das várias opções e dos vários níveis de armazenamento
+### Principais opções de preços e níveis de armazenamento
+
+Na AWS, os modelos de preços de armazenamento variam conforme o serviço (ex.: Amazon S3, EBS, Glacier) e o nível de armazenamento escolhido. A ideia é equilibrar custo, desempenho e durabilidade de acordo com o perfil dos dados (frequência de acesso, criticidade, tempo de retenção).
+
+**Amazon S3 (Simple Storage Service)**
+
+- S3 Standard
+
+   - Alta durabilidade e baixa latência.
+
+   - Uso: dados acessados com frequência.
+
+   - Preço: mais caro por GB.
+
+- S3 Standard-IA (Infrequent Access)
+
+   - Para dados acessados ocasionalmente.
+
+   - Preço menor por GB, mas cobra taxa por recuperação.
+
+- S3 One Zone-IA
+
+   - Armazena em uma única zona de disponibilidade.
+
+   - Mais barato, mas menos resiliente.
+
+- S3 Glacier / Glacier Deep Archive
+
+   - Armazenamento de longo prazo e baixo custo.
+
+   - Uso: arquivamento, backup, retenção regulatória.
+
+   - Recuperação pode levar minutos ou horas.
+
+**Amazon EBS (Elastic Block Store)**
+
+- General Purpose SSD (gp3/gp2)
+
+   - Balanceia preço e desempenho.
+
+   - Uso: workloads gerais, sistemas operacionais.
+
+- Provisioned IOPS SSD (io2/io1)
+
+   - Alta performance e baixa latência.
+
+   - Uso: bancos de dados críticos.
+
+- Throughput Optimized HDD (st1)
+
+   - Otimizado para grandes volumes sequenciais.
+
+   - Uso: big data, data warehouses.
+
+- Cold HDD (sc1)
+
+   - Mais barato, para dados raramente acessados.
+
+**Amazon Glacier e Glacier Deep Archive**
+
+- Custos extremamente baixos.
+
+- Uso: retenção de longo prazo (anos).
+
+- Recuperação lenta e com custo adicional.
+
+🚨 Pontos de atenção
+
+- Custos de armazenamento não incluem apenas o preço por GB, mas também taxas de recuperação e transferência de dados.
+
+- S3 Glacier e IA são baratos para armazenar, mas caros para recuperar.
+
+- EBS cobra por provisionamento, não apenas por uso.
+
+- Escolher o nível errado pode gerar custos ocultos (ex.: recuperar dados frequentemente de Glacier é caro).
