@@ -67,6 +67,22 @@ A AWS oferece um conjunto robusto de serviços de data analytics que permitem co
 
    - Uso adequado: monitoramento em tempo real, dashboards de eventos, análise de logs contínuos.
 
+- AWS Glue
+
+   - Serviço de ETL (extração, transformação e carga) totalmente gerenciado.
+
+   - Facilita a preparação e catalogação de dados para análise.
+
+   - Uso adequado: criação de pipelines de dados e integração com data lakes.
+
+- Amazon QuickSight
+
+   - Serviço de Business Intelligence (BI).
+
+   - Cria dashboards interativos e relatórios visuais.
+
+   - Uso adequado: visualização de insights e compartilhamento com usuários de negócio.
+
 
 
 
