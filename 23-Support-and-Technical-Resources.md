@@ -179,6 +179,56 @@ A AWS oferece diferentes planos de suporte que vão desde opções gratuitas (at
 
 # Função da Rede de Parceiros da AWS, incluindo provedores independentes de software e integradores de sistemas
 
-### Identificação da função do Trusted Advisor, do AWS Health Dashboard e da API do AWS Health para ajudar a gerenciar e monitorar ambientes para otimização de custos
+### Funções principais
+
+Essas três ferramentas — AWS Trusted Advisor, AWS Health Dashboard e AWS Health API — são fundamentais para monitorar, gerenciar e otimizar ambientes na nuvem, especialmente em relação a custos, segurança e disponibilidade.
+
+- AWS Trusted Advisor
+
+   - Fornece recomendações automáticas para otimização de custos, segurança, performance e limites de serviço.
+
+   - Exemplos de uso:
+
+      - Identificar instâncias EC2 subutilizadas.
+
+      - Sugerir uso de Reserved Instances ou Savings Plans.
+
+      - Detectar buckets S3 sem criptografia.
+
+   - Ajuda diretamente na redução de custos e na melhoria da eficiência.
+
+- AWS Health Dashboard
+
+   - Mostra o status em tempo real dos serviços da AWS que impactam seu ambiente.
+
+   - Inclui eventos planejados (manutenções) e não planejados (falhas).
+
+   - Permite que equipes de TI se preparem para interrupções ou mudanças que possam afetar workloads.
+
+   - Ajuda na continuidade operacional e evita custos de downtime.
+
+- AWS Health API
+
+   - Interface programática para acessar os mesmos dados do Health Dashboard.
+
+   - Permite integração com sistemas de monitoramento e automação (ex.: enviar alertas para Slack, ServiceNow ou PagerDuty).
+
+   - Uso adequado: empresas que precisam de respostas rápidas e automáticas a eventos que podem gerar impacto financeiro ou operacional.
+
+🚨 Pontos de atenção
+
+- Trusted Advisor é proativo: ajuda a encontrar oportunidades de economia.
+
+- Health Dashboard é reativo: mostra status e eventos que podem afetar custos indiretos.
+
+- Health API é integrador: permite automação para reduzir riscos e custos de forma ágil.
+
+- Juntos, eles oferecem uma visão completa de otimização e resiliência.
 
 ### Identificação da função da equipe de confiança e segurança da AWS para denunciar qualquer abuso dos recursos da AWS 
+
+
+
+
+
+
