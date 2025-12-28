@@ -83,6 +83,27 @@ A AWS oferece um conjunto robusto de serviços de data analytics que permitem co
 
    - Uso adequado: visualização de insights e compartilhamento com usuários de negócio.
 
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+Athena | Consultas SQL em S3 | Análise rápida de dados sem ETL
+Kinesis | Streaming em tempo real | Logs, IoT, eventos contínuos
+Glue | ETL e preparação de dados | Construção de pipelines e data lakes
+QuickSight | BI e visualização | Dashboards e relatórios interativos
+
+🚨 Pontos de atenção
+
+- Athena é ótimo para análises ad-hoc e rápidas.
+
+- Kinesis é essencial para cenários de tempo real.
+
+- Glue organiza e transforma dados para consumo.
+
+- QuickSight traduz dados em insights visuais para usuários finais.
+
+- Juntos, eles formam um pipeline completo: coleta (Kinesis) → preparação (Glue) → análise (Athena) → visualização (QuickSight).
+
 
 
 
