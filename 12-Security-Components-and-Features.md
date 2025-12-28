@@ -2,7 +2,7 @@
 
 ### Principais serviços de segurança da AWS
 
-A AWS oferece diversos recursos e serviços de segurança que ajudam a proteger aplicações, dados e infraestrutura contra ameaças, além de facilitar a governança e conformidade. Vamos detalhar os principais que você citou:
+A AWS oferece diversos recursos e serviços de segurança que ajudam a proteger aplicações, dados e infraestrutura contra ameaças, além de facilitar a governança e conformidade. Vamos detalhar os principais:
 
 - AWS WAF (Web Application Firewall)
 
