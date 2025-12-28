@@ -119,11 +119,55 @@ As instâncias reservadas (Reserved Instances – RIs) da AWS oferecem descontos
 
 - Sempre avaliar workloads: se forem estáveis, Standard RIs são melhores; se houver incerteza, Convertible RIs ou Savings Plans são mais seguros.
 
-### Descrição do comportamento das instâncias reservadas no AWS Organizations
+### Comportamento das instâncias reservadas no AWS Organizations
 
+No AWS Organizations, as instâncias reservadas (RIs) funcionam como um benefício de faturamento compartilhado: os descontos de RIs compradas em uma conta podem ser aplicados automaticamente a instâncias sob demanda em outras contas da organização, desde que os atributos (tipo, região, plataforma) sejam compatíveis
 
+- Compartilhamento automático de descontos
 
+   - Por padrão, os descontos de RIs são aplicados em toda a organização.
 
+   - Isso significa que se uma conta compra uma RI, outras contas podem se beneficiar do preço reduzido em instâncias sob demanda correspondentes.
+
+   - Esse comportamento pode ser ativado ou desativado pelo administrador da organização.
+
+- Atributos que determinam a aplicação
+
+   - O desconto só é aplicado se a instância sob demanda tiver os mesmos atributos da RI:
+
+      - Tipo de instância (ex.: m5.large).
+
+      - Região.
+
+      - Plataforma (Linux/Windows).
+
+      - Tenancy (compartilhado ou dedicado).
+
+- Prioridade de aplicação
+
+   - Primeiro, o desconto é aplicado às instâncias sob demanda na conta que comprou a RI.
+
+   - Se houver capacidade excedente, o benefício é distribuído para outras contas da organização.
+
+- Flexibilidade regional e de tamanho
+
+   - RIs regionais oferecem size flexibility (aplicam desconto a diferentes tamanhos dentro da mesma família).
+
+   - Isso aumenta a chance de que o benefício seja aproveitado por múltiplas contas.
+
+- Controle administrativo
+
+   - O administrador pode decidir se os descontos de RIs devem ser compartilhados entre todas as contas ou restritos à conta compradora.
+
+   - Isso é útil em cenários de chargeback interno, onde cada equipe paga apenas pelo que consome.
+
+🚨 Pontos de atenção
+
+- Savings Plans são hoje recomendados pela AWS como alternativa mais flexível, pois aplicam descontos automaticamente em EC2, Fargate e Lambda sem depender de atributos fixos.
+
+- É importante alinhar a estratégia de RIs com a política de governança de custos da organização.
+
+- O compartilhamento pode gerar economia significativa, mas também exige gestão financeira interna para evitar conflitos entre equipes.
 
 
 # Opções e níveis de armazenamento
