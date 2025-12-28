@@ -57,7 +57,59 @@ Architecture Center | aws.amazon.com/architecture | Padrões e diagramas arquite
 
 
 
-### Identificação e localização de recursos técnicos da AWS (por exemplo, recomendações da AWS, AWS Knowledge Center e AWS re:Post)
+### Principais recursos técnicos da AWS
+
+A AWS disponibiliza diversos recursos técnicos oficiais para apoiar desenvolvedores, arquitetos e equipes de TI. Eles estão organizados em portais específicos que oferecem recomendações, tutoriais, guias e fóruns de suporte.
+
+- Recomendações da AWS (AWS Trusted Advisor & Well-Architected)
+
+   - Trusted Advisor: fornece recomendações automáticas sobre custos, segurança, performance e limites de serviço.
+
+   - Well-Architected Framework: conjunto de boas práticas para projetar workloads seguros, resilientes e eficientes.
+
+   - Localização: AWS Trusted Advisor e AWS Well-Architected.
+
+- AWS Knowledge Center
+
+   - Base de conhecimento oficial com artigos de suporte e tutoriais.
+
+   - Ajuda a resolver dúvidas comuns sobre serviços, configuração e boas práticas.
+
+   - Localização: AWS Knowledge Center.
+
+- AWS re:Post
+
+   - Comunidade técnica oficial da AWS (substitui os antigos fóruns).
+
+   - Usuários e especialistas compartilham respostas e soluções para problemas técnicos.
+
+   - Localização: AWS re:Post.
+
+- Documentação oficial da AWS
+
+   - Guias de usuário, APIs, SDKs e tutoriais detalhados.
+
+   - Localização: AWS Documentation.
+
+📊 Comparação prática
+
+Recurso | Função principal | Local oficial
+-- | -- | --
+Trusted Advisor | Recomendações automáticas | aws.amazon.com/premiumsupport/trustedadvisor
+Well-Architected | Boas práticas de arquitetura | aws.amazon.com/architecture/well-architected
+Knowledge Center | Base de conhecimento | aws.amazon.com/premiumsupport/knowledge-center
+re:Post | Comunidade técnica | repost.aws
+Documentação | Referência técnica detalhada | docs.aws.amazon.com
+
+🚨 Pontos de atenção
+
+- Trusted Advisor e Well-Architected são ideais para planejamento e otimização.
+
+- Knowledge Center e Documentação são voltados para execução e suporte técnico.
+
+- re:Post é excelente para interação com a comunidade e resolução de dúvidas práticas.
+
+
 
 # Planos do AWS Support
 
