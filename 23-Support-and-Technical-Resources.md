@@ -225,8 +225,33 @@ Essas três ferramentas — AWS Trusted Advisor, AWS Health Dashboard e AWS Heal
 
 - Juntos, eles oferecem uma visão completa de otimização e resiliência.
 
-### Identificação da função da equipe de confiança e segurança da AWS para denunciar qualquer abuso dos recursos da AWS 
+### Função da equipe de confiança e segurança da AWS
 
+A AWS Trust & Safety Team é responsável por receber denúncias de uso abusivo ou ilegal dos recursos da AWS, investigar os casos e tomar medidas apropriadas para proteger clientes e a integridade da plataforma.
+
+- Receber denúncias de abuso
+
+- Usuários podem denunciar suspeitas de uso abusivo (spam, phishing, ataques, atividades ilegais) por meio do formulário de abuso da AWS ou enviando e-mail para trustandsafety@support.aws.com.
+
+- Investigar incidentes
+
+   - A equipe utiliza as informações fornecidas para analisar e validar o incidente.
+
+   - Pode solicitar dados adicionais ao denunciante para aprofundar a investigação.
+
+- Resolver e mediar
+
+   - Trabalha para resolver o incidente denunciado.
+
+   - Se necessário, atua como mediadora entre o denunciante e o cliente responsável pelo recurso.
+
+   - Compartilha informações apenas com permissão prévia da parte envolvida
+
+- Proteger a plataforma
+
+   - Garante que recursos da AWS não sejam usados para fins maliciosos, ofensivos ou ilegais.
+
+   - Atua em conformidade com políticas de segurança e regulamentos aplicáveis
 
 
 
