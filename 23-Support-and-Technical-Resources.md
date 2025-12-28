@@ -253,6 +253,14 @@ A AWS Trust & Safety Team é responsável por receber denúncias de uso abusivo 
 
    - Atua em conformidade com políticas de segurança e regulamentos aplicáveis
 
+🚨 Pontos de atenção
+
+- Denúncias podem incluir spam, phishing, ataques DDoS, distribuição de malware ou atividades ilegais.
+
+- O processo é confidencial e conduzido pela equipe especializada da AWS.
+
+- É importante fornecer informações detalhadas (logs, endereços IP, URLs) para agilizar a investigação.
+
 
 
 
