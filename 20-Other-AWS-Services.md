@@ -181,6 +181,15 @@ CodeBuild | Build e testes automatizados | Compilação e integração contínua
 CodePipeline | Orquestração de CI/CD | Automação de entrega de software
 X-Ray | Observabilidade e rastreamento | Depuração e análise de performance
 
+🚨 Pontos de atenção
+
+- CodeBuild elimina a necessidade de servidores dedicados para builds.
+
+- CodePipeline garante consistência e automação em todo o ciclo de entrega.
+
+- X-Ray é essencial em arquiteturas de microserviços, onde rastrear requisições é complexo.
+
+- Juntos, eles formam um fluxo completo: CodeBuild (compila/testa) → CodePipeline (orquestra entrega) → X-Ray (observa e depura).
 
 # Serviços de computação para usuários finais do Amazon AppStream 2.0, do Amazon WorkSpaces e do Amazon WorkSpaces Secure Browser
 
