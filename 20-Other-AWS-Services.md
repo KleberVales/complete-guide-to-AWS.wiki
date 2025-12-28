@@ -191,9 +191,108 @@ X-Ray | Observabilidade e rastreamento | Depuração e análise de performance
 
 - Juntos, eles formam um fluxo completo: CodeBuild (compila/testa) → CodePipeline (orquestra entrega) → X-Ray (observa e depura).
 
-# Serviços de computação para usuários finais do Amazon AppStream 2.0, do Amazon WorkSpaces e do Amazon WorkSpaces Secure Browser
+# Serviços de computação para usuários finais
 
-# Serviços de frontend para web e dispositivos móveis do AWS Amplify e AWS AppSync
+Na AWS, os serviços de computação para usuários finais permitem que empresas ofereçam ambientes de trabalho virtuais, aplicações e navegadores seguros sem depender de infraestrutura local. Os principais são Amazon AppStream 2.0, Amazon WorkSpaces e Amazon WorkSpaces Secure Browser.
+
+- Amazon AppStream 2.0
+
+   - Serviço de streaming de aplicações.
+
+   - Permite entregar softwares para usuários finais sem necessidade de instalação local.
+
+   - Uso adequado: fornecer acesso a aplicações pesadas (CAD, IDEs, softwares corporativos) em qualquer dispositivo via navegador.
+
+- Amazon WorkSpaces
+
+   - Serviço de desktop virtual (VDI).
+
+   - Cria ambientes de trabalho completos na nuvem, acessíveis de qualquer lugar.
+
+   - Uso adequado: substituir ou complementar desktops físicos, oferecendo segurança e escalabilidade.
+
+- Amazon WorkSpaces Secure Browser
+
+   - Serviço de navegador isolado e seguro baseado em nuvem.
+
+   - Permite acessar sites e aplicações web sem risco de exposição direta da rede corporativa.
+
+   - Uso adequado: proteger contra ameaças da web, oferecer navegação segura para usuários remotos ou terceirizados.
+
+📊 Comparação prática
+
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+AppStream 2.0 | Streaming de aplicações | Entregar softwares pesados via navegador
+WorkSpaces | Desktop virtual | Substituir desktops físicos com VDI
+WorkSpaces Secure Browser | Navegador seguro | Navegação protegida em ambientes corporativos
+
+🚨 Pontos de atenção
+
+- AppStream 2.0 é ideal para aplicações específicas sem necessidade de desktop completo.
+
+- WorkSpaces oferece uma experiência de desktop completo, útil para equipes remotas.
+
+- Secure Browser adiciona uma camada de segurança contra ameaças da web.
+
+- Juntos, eles permitem criar um ecossistema seguro e flexível de trabalho remoto.
+
+
+
+
+# Serviços de frontend da AWS
+
+Na AWS, os serviços de frontend para web e dispositivos móveis ajudam desenvolvedores a criar aplicações modernas, escaláveis e integradas com backend em nuvem. Os dois principais são AWS Amplify e AWS AppSync.
+
+- AWS Amplify
+
+   - Framework e conjunto de ferramentas para desenvolvimento de aplicações web e mobile.
+
+   - Facilita a criação de frontends integrados com serviços da AWS (Auth, Storage, APIs, Analytics).
+
+   - Recursos:
+
+      - Hospedagem de sites estáticos e apps.
+
+      - Autenticação de usuários (com Amazon Cognito).
+
+      - Integração com bancos de dados e APIs.
+
+      - Suporte a frameworks modernos (React, Angular, Vue, Flutter).
+
+   - Uso adequado: acelerar desenvolvimento de apps full-stack sem precisar configurar manualmente toda a infraestrutura.
+
+- AWS AppSync
+
+   - Serviço gerenciado de GraphQL API.
+
+   - Permite que aplicações web e mobile consultem e atualizem dados de forma eficiente.
+
+   - Recursos:
+
+      - Integração com DynamoDB, Lambda, RDS e outros serviços.
+
+      - Suporte a sincronização em tempo real (real-time data).
+
+      - Offline-first: apps continuam funcionando mesmo sem conexão, sincronizando dados depois.
+
+   - Uso adequado: aplicações que precisam de APIs flexíveis, colaboração em tempo real ou sincronização offline.
+
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+Amplify | Framework para apps web/mobile | Desenvolvimento rápido com integração nativa à AWS
+AppSync | GraphQL API gerenciada | Sincronização de dados em tempo real e offline
+
+🚨 Pontos de atenção
+
+- Amplify é voltado para desenvolvedores frontend que querem rapidez e simplicidade.
+
+- AppSync é ideal para aplicações que exigem APIs modernas e colaboração em tempo real.
+
+- Juntos, eles podem ser usados em um stack completo: Amplify para frontend + AppSync para backend GraphQL.
 
 # Serviços de IoT (por exemplo, AWS IoT Core) 
 
