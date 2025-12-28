@@ -36,6 +36,27 @@ A AWS mantém um ecossistema rico de conteúdo oficial para aprendizado e consul
 
    - Uso adequado: projetar soluções escaláveis e seguras na nuvem.
 
+📊 Comparação prática
+
+Recurso | Local oficial | Uso adequado
+-- | -- | --
+Whitepapers | aws.amazon.com/whitepapers | Diretrizes técnicas e estratégicas
+Blogs | aws.amazon.com/blogs | Novidades, tutoriais e tendências
+Documentação | docs.aws.amazon.com | Referência técnica detalhada
+Architecture Center | aws.amazon.com/architecture | Padrões e diagramas arquiteturais
+
+🚨 Pontos de atenção
+
+- Todos esses recursos são gratuitos e oficiais da AWS.
+
+- Whitepapers e Architecture Center são ideais para planejamento estratégico.
+
+- Blogs e Documentação são mais práticos para execução e operação.
+
+- É recomendável acompanhar os blogs regionais (ex.: AWS Brasil Blog) para conteúdos localizados.
+
+
+
 ### Identificação e localização de recursos técnicos da AWS (por exemplo, recomendações da AWS, AWS Knowledge Center e AWS re:Post)
 
 # Planos do AWS Support
