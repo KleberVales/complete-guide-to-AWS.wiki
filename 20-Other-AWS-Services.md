@@ -294,6 +294,49 @@ AppSync | GraphQL API gerenciada | Sincronização de dados em tempo real e offl
 
 - Juntos, eles podem ser usados em um stack completo: Amplify para frontend + AppSync para backend GraphQL.
 
-# Serviços de IoT (por exemplo, AWS IoT Core) 
+# Serviços de IoT da AWS
+
+O principal serviço de IoT da AWS é o AWS IoT Core, que conecta dispositivos à nuvem de forma segura e escalável. Ele permite coletar, processar e integrar dados de sensores e dispositivos com outros serviços da AWS, como Lambda, S3 e Kinesis.
+
+- AWS IoT Core
+
+   - Conecta dispositivos à nuvem com protocolos como MQTT, HTTPS e LoRaWAN.
+
+   - Oferece autenticação mútua e criptografia ponta a ponta.
+
+   - Permite filtrar, transformar e agir sobre dados em tempo real.
+
+- AWS IoT Device Management
+
+   - Gerencia frotas de dispositivos IoT em escala.
+
+   - Facilita provisionamento, monitoramento e atualização remota.
+
+- AWS IoT Greengrass
+
+   - Extensão da nuvem para dispositivos locais.
+
+   - Permite executar funções Lambda e processar dados offline.
+
+- AWS IoT Analytics
+
+   - Processa e analisa grandes volumes de dados IoT.
+
+   - Integra com machine learning para insights avançados.
+
+- AWS IoT Device Defender
+
+   - Serviço de segurança para IoT.
+
+   - Detecta comportamentos anômalos e aplica políticas de proteção.
+
+- AWS IoT SiteWise
+
+   - Coleta e organiza dados industriais de equipamentos.
+
+   - Ideal para fábricas e ambientes de produção.
+
+
+ 
 
 
