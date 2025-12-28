@@ -113,7 +113,69 @@ Documentação | Referência técnica detalhada | docs.aws.amazon.com
 
 # Planos do AWS Support
 
-### Identificação das opções do AWS Support para clientes da AWS (por exemplo, atendimento ao cliente e comunidades, AWS Developer Support, AWS Business Support, Suporte AWS Empresarial Rápido e AWS Enterprise Support) 
+### Opções de suporte da AWS
+
+A AWS oferece diferentes planos de suporte que vão desde opções gratuitas (atendimento ao cliente e comunidades) até planos pagos com suporte técnico avançado (Developer, Business, Enterprise On-Ramp e Enterprise). Cada plano equilibra custo, velocidade de resposta e nível de especialização.
+
+- Atendimento ao cliente e comunidades
+
+   - Incluso para todos os clientes (Basic Support).
+
+   - Acesso 24/7 ao AWS Support Center, documentação, artigos técnicos e comunidade AWS re:Post.
+
+   - Suporte para questões de conta e cobrança, mas não inclui suporte técnico detalhado.
+
+- AWS Developer Support
+
+   - Suporte técnico básico para desenvolvedores.
+
+   - Inclui orientação sobre melhores práticas e acesso ao Trusted Advisor (checks limitados).
+
+   - Tempo de resposta: até 12 horas para casos de baixa severidade.
+
+   - Ideal para ambientes de teste e desenvolvimento.
+
+- AWS Business Support
+
+   - Suporte técnico 24/7 por telefone, chat e e-mail.
+
+   - Acesso completo ao Trusted Advisor e ao AWS Personal Health Dashboard.
+
+   - Tempo de resposta: até 1 hora para casos críticos.
+
+   - Indicado para workloads de produção.
+
+- Suporte AWS Empresarial Rápido (Enterprise On-Ramp)
+
+   - Nível intermediário entre Business e Enterprise.
+
+   - Inclui orientação de especialistas e suporte proativo.
+
+   - Tempo de resposta: até 30 minutos para casos críticos.
+
+   - Ideal para empresas em crescimento acelerado que precisam de suporte avançado sem custo total do Enterprise.
+
+- AWS Enterprise Support
+
+   - Suporte premium com Technical Account Manager (TAM) dedicado.
+
+   - Revisões arquiteturais, planejamento de custos e suporte proativo.
+
+   - Tempo de resposta: até 15 minutos para casos críticos.
+
+   - Indicado para empresas com workloads críticos e complexos.
+
+🚨 Pontos de atenção
+
+- Todos os clientes têm acesso ao suporte básico (conta, cobrança, documentação, comunidade).
+
+- Developer Support é suficiente para quem está começando ou testando workloads.
+
+- Business Support é recomendado para ambientes de produção.
+
+- Enterprise On-Ramp é uma opção intermediária para empresas em expansão.
+
+- Enterprise Support é o mais completo, com suporte proativo e TAM dedicado.
 
 # Função da Rede de Parceiros da AWS, incluindo provedores independentes de software e integradores de sistemas
 
