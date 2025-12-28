@@ -1,6 +1,71 @@
 # Opções de compra de computação na AWS
 
-### Identificação de quando usar várias opções de compra de computação
+### Quando usar cada opção
+
+A AWS oferece várias opções de compra de computação (sob demanda, reservadas, spot, savings plans, hosts dedicados, instâncias dedicadas e reserva de capacidade). Cada uma é indicada para cenários diferentes, dependendo de custo, previsibilidade, flexibilidade e requisitos de compliance.
+
+- Instâncias sob demanda (On-Demand)
+
+   - Quando usar: workloads imprevisíveis, testes, desenvolvimento, aplicações de curto prazo.
+
+   - Por quê: máxima flexibilidade, sem compromisso de longo prazo.
+
+- Instâncias reservadas (Reserved Instances)
+
+   - Quando usar: workloads estáveis e contínuos (ex.: bancos de dados, aplicações críticas).
+
+   - Por quê: oferecem descontos significativos em troca de compromisso de 1 ou 3 anos.
+
+- Instâncias spot (Spot Instances)
+
+   - Quando usar: tarefas tolerantes a interrupções (big data, machine learning, simulações, processamento batch).
+
+   - Por quê: muito mais baratas (até 90% de desconto), mas podem ser encerradas pela AWS.
+
+- Savings Plans
+
+   - Quando usar: workloads variados, mas com uso consistente ao longo do tempo.
+
+   - Por quê: oferecem descontos flexíveis em EC2, Fargate e Lambda sem amarrar a tipos específicos de instância.
+
+- Hosts dedicados (Dedicated Hosts)
+
+   - Quando usar: quando há requisitos de licenciamento específico (ex.: Oracle, Windows Server) ou compliance regulatório.
+
+   - Por quê: você controla o host físico, garantindo isolamento e compatibilidade com licenças.
+
+- Instâncias dedicadas (Dedicated Instances)
+
+   - Quando usar: quando é necessário isolamento de hardware, mas sem controle sobre o host físico.
+
+   - Por quê: garante que sua instância não compartilhe hardware com outros clientes.
+
+- Reserva de capacidade (Capacity Reservation)
+
+   - Quando usar: workloads críticos que precisam de garantia de disponibilidade em uma zona específica.
+
+   - Por quê: assegura que a capacidade estará disponível quando você precisar.
+
+📊 Comparação prática
+
+Opção | Cenário ideal | Benefício principal
+-- | -- | --
+Sob demanda | Testes, workloads imprevisíveis | Flexibilidade máxima
+Reservadas | Workloads estáveis | Economia de longo prazo
+Spot | Batch jobs, ML, simulações | Custo extremamente baixo
+Savings Plans | Uso consistente e variado | Flexibilidade + economia
+Hosts dedicados | Licenciamento/compliance | Controle sobre hardware físico
+Instâncias dedicadas | Isolamento de hardware | Segurança e compliance
+Reserva de capacidade | Workloads críticos | Garantia de disponibilidade
+
+🚨 Pontos de atenção
+
+- Combine opções para otimizar custos: por exemplo, sob demanda para testes, reservadas/savings plans para produção e spot para processamento paralelo.
+
+- Avalie requisitos de compliance e licenciamento antes de escolher entre hosts ou instâncias dedicadas.
+
+- Use reserva de capacidade apenas quando a disponibilidade imediata for crítica.
+
 
 ### Descrição da flexibilidade das instâncias reservadas 
 
