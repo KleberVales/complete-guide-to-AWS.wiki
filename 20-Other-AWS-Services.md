@@ -91,6 +91,56 @@ Amazon SES | E-mail em escala | Notificações, marketing, e-mails transacionais
 
 Na AWS, os serviços de capacitação de clientes são voltados para oferecer suporte técnico, orientação e boas práticas para que empresas e desenvolvedores consigam usar a nuvem de forma eficiente e segura. O principal exemplo é o AWS Support, mas existem outras iniciativas complementares. 
 
+- AWS Support
+
+   - Serviço de suporte técnico com diferentes planos (Basic, Developer, Business e Enterprise).
+
+   - Oferece acesso a engenheiros de suporte, recomendações de melhores práticas e ajuda na resolução de problemas.
+
+   - Uso adequado: desde dúvidas iniciais até suporte avançado em arquiteturas críticas.
+
+- AWS Trusted Advisor
+
+   - Ferramenta que fornece recomendações automáticas sobre custos, performance, segurança e limites de serviço.
+
+   - Uso adequado: otimização contínua da infraestrutura.
+
+- AWS Knowledge Center & Documentação
+
+   - Base de conhecimento com artigos, tutoriais e guias oficiais.
+
+   - Uso adequado: autoatendimento e aprendizado contínuo.
+
+- AWS Well-Architected Tool
+
+   - Ajuda a revisar workloads com base nas boas práticas do AWS Well-Architected Framework.
+
+   - Uso adequado: garantir que aplicações estejam seguras, resilientes e eficientes.
+
+- AWS Training & Certification
+
+   - Cursos e certificações oficiais para capacitar equipes em nuvem.
+
+   - Uso adequado: desenvolvimento de habilidades e validação de conhecimento.
+
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+AWS Support | Suporte técnico | Resolução de problemas e orientação especializada
+Trusted Advisor | Recomendações automáticas | Otimização de custos, segurança e performance
+Knowledge Center | Base de conhecimento | Autoatendimento e tutoriais
+Well-Architected Tool | Revisão de workloads | Avaliação de boas práticas
+Training & Certification | Capacitação | Formação e validação de profissionais
+
+🚨 Pontos de atenção
+
+- O nível de suporte (Basic, Developer, Business, Enterprise) deve ser escolhido conforme a criticidade da aplicação.
+
+- Ferramentas como Trusted Advisor e Well-Architected Tool ajudam a prevenir problemas antes que eles ocorram.
+
+- Treinamento e certificação são essenciais para equipes que querem adotar nuvem em escala.
+
 # Serviços e recursos de ferramentas do desenvolvedor (por exemplo, AWS CodeBuild, AWS CodePipeline e AWS X-Ray) 
 
 # Serviços de computação para usuários finais do Amazon AppStream 2.0, do Amazon WorkSpaces e do Amazon WorkSpaces Secure Browser
