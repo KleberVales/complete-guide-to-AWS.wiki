@@ -141,7 +141,46 @@ Training & Certification | Capacitação | Formação e validação de profissio
 
 - Treinamento e certificação são essenciais para equipes que querem adotar nuvem em escala.
 
-# Serviços e recursos de ferramentas do desenvolvedor (por exemplo, AWS CodeBuild, AWS CodePipeline e AWS X-Ray) 
+# Principais serviços e recursos de ferramentas do desenvolvedor
+
+Na AWS, os serviços e ferramentas para desenvolvedores ajudam a implementar práticas de DevOps, CI/CD (Continuous Integration/Continuous Delivery) e observabilidade. Os exemplos que você citou — AWS CodeBuild, AWS CodePipeline e AWS X-Ray — são peças centrais nesse ecossistema.
+
+- AWS CodeBuild
+
+   - Serviço de compilação e testes automatizados.
+
+   - Permite criar, testar e empacotar código sem necessidade de gerenciar servidores.
+
+   - Uso adequado: pipelines de CI/CD, execução de testes unitários e integração contínua.
+
+- AWS CodePipeline
+
+   - Serviço de orquestração de pipelines de entrega contínua.
+
+   - Automatiza etapas como build, teste e deploy.
+
+   - Integra com CodeBuild, CodeDeploy e outros serviços.
+
+   - Uso adequado: entrega contínua de aplicações com qualidade e agilidade.
+
+- AWS X-Ray
+
+   - Serviço de observabilidade e rastreamento distribuído.
+
+   - Permite analisar requisições em aplicações distribuídas (microserviços, APIs).
+
+   - Ajuda a identificar gargalos de performance e erros.
+
+   - Uso adequado: monitoramento de aplicações complexas e depuração de problemas. 
+
+📊 Comparação prática
+
+Serviço | Função principal | Uso adequado
+-- | -- | --
+CodeBuild | Build e testes automatizados | Compilação e integração contínua
+CodePipeline | Orquestração de CI/CD | Automação de entrega de software
+X-Ray | Observabilidade e rastreamento | Depuração e análise de performance
+
 
 # Serviços de computação para usuários finais do Amazon AppStream 2.0, do Amazon WorkSpaces e do Amazon WorkSpaces Secure Browser
 
