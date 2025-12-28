@@ -87,7 +87,9 @@ Amazon SES | E-mail em escala | Notificações, marketing, e-mails transacionais
 - Ambos podem ser integrados com outros serviços AWS (ex.: Lambda, DynamoDB, S3) para criar soluções completas de comunicação.
 
 
-# Serviços de capacitação de clientes (por exemplo, AWS Support) 
+# Serviços de capacitação de clientes da AWS
+
+Na AWS, os serviços de capacitação de clientes são voltados para oferecer suporte técnico, orientação e boas práticas para que empresas e desenvolvedores consigam usar a nuvem de forma eficiente e segura. O principal exemplo é o AWS Support, mas existem outras iniciativas complementares. 
 
 # Serviços e recursos de ferramentas do desenvolvedor (por exemplo, AWS CodeBuild, AWS CodePipeline e AWS X-Ray) 
 
