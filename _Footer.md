@@ -1,9 +1,12 @@
 ## ✉️ Contact
 
-Connect with me:  klebervales.dev@gmail.com\
+Connect with me:  
+
+klebervales.dev@gmail.com
+
 [LinkedIn](https://www.linkedin.com/in/klebervales) | [GitHub](https://github.com/KleberVales)
 
-Kleber Vales
+**Kleber Vales**
 
 Java & Spring Software Engineer
 
