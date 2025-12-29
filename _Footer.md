@@ -2,9 +2,9 @@
 
 Connect with me:  
 
-email: klebervales.dev@gmail.com
+Email: klebervales.dev@gmail.com
 
-[LinkedIn](https://www.linkedin.com/in/klebervales) | [GitHub](https://github.com/KleberVales)
+Redes: [LinkedIn](https://www.linkedin.com/in/klebervales) | [GitHub](https://github.com/KleberVales)
 
 **Kleber Vales**
 
