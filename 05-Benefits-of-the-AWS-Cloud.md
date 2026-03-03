@@ -1,49 +1,49 @@
-# Proposta de valor da AWS
+# AWS Value Proposition
 
-A proposta de valor da AWS é oferecer infraestrutura de nuvem segura, escalável e sob demanda, com modelo de pagamento conforme o uso, permitindo que empresas inovem mais rápido, reduzam custos e alcancem usuários globalmente sem precisar investir em data centers próprios
+The AWS value proposition is to offer secure, scalable, and on-demand cloud infrastructure with a pay-as-you-go model, enabling companies to innovate faster, reduce costs, and reach users globally without the need to invest in their own data centers.
 
+### 🚀 Key Benefits of the Global Infrastructure
 
-# 🚀 Benefícios principais da infraestrutura global
+**Deployment Speed:**
 
-**Velocidade de implantação:**
+- Resources can be created within minutes, without the need to purchase or install hardware.
 
-- Recursos podem ser criados em minutos, sem necessidade de comprar ou instalar hardware.
+- Enables rapid launch of new products and services in any market.
 
-- Permite lançar novos produtos e serviços rapidamente em qualquer mercado.
+**Global Reach:**
 
-**Alcance global:**
+- Presence in dozens of regions and hundreds of points of presence (edge locations).
 
-- Presença em dezenas de regiões e centenas de pontos de presença (locais da borda).
+- Users access services from the nearest region, reducing latency.
 
-- Usuários acessam serviços a partir da região mais próxima, reduzindo latência.
+**High Availability and Resilience:**
 
-**Alta disponibilidade e resiliência:**
+- Distribution across multiple Availability Zones within each region.
 
-- Distribuição em múltiplas Zonas de Disponibilidade dentro de cada região.
+- If one zone fails, another automatically takes over.
 
-- Se uma zona falhar, outra assume automaticamente.
+**Elastic Scalability:**
 
-**Escalabilidade elástica:**
+- Ability to increase or decrease resources according to demand, without interruptions.
 
-- Capacidade de aumentar ou reduzir recursos conforme a demanda, sem interrupções.
+**Compliance and Data Sovereignty:**
 
-- Conformidade e soberania de dados:
+- Specific regions meet local legal requirements (e.g., keeping data in the European Union or Brazil).
 
-- Regiões específicas atendem requisitos legais locais (ex.: manter dados na União Europeia ou no Brasil).
+**Distributed Security:**
 
-**Segurança distribuída:**
+- Protection against DDoS attacks and global threats at Edge Locations, before reaching the backend.
 
-- Proteção contra ataques DDoS e ameaças globais nos Locais da Borda, antes de chegarem ao backend.
+### 📊 Practical Comparison
 
-**📊 Comparação prática**
+| Benefit              | Direct Impact                     | Example Use Case              |
+|-----------------------|-----------------------------------|--------------------------------|
+| Deployment Speed      | Launch services in minutes        | Startup launching a global app |
+| Global Reach          | Users served in any country       | International e-commerce       |
+| High Availability     | Continuity even during failures   | 24/7 digital bank              |
+| Scalability           | Automatic capacity adjustment     | Streaming during major events  |
+| Compliance            | Meet local legal requirements     | Medical data in the EU         |
+| Distributed Security  | Defense against attacks           | Global news websites           |
 
-Benefício | Impacto direto | Exemplo de uso
--- | -- | --
-Velocidade de implantação | Lançar serviços em minutos | Startup lançando app global
-Alcance global | Usuários atendidos em qualquer país | E-commerce internacional
-Alta disponibilidade | Continuidade mesmo em falhas | Banco digital 24/7
-Escalabilidade | Ajuste automático de capacidade | Streaming em grandes eventos
-Conformidade | Atender leis locais | Dados médicos na UE
-Segurança distribuída | Defesa contra ataques | Sites de notícias globais
 
 
