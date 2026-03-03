@@ -1,53 +1,34 @@
-# Princípios de design da AWS
+# AWS Design Principles
 
-Os princípios de design da AWS são diretrizes recomendadas pelo AWS Well-Architected Framework para ajudar arquitetos e engenheiros a projetar sistemas na nuvem que sejam seguros, resilientes, eficientes e sustentáveis.
+AWS design principles are guidelines recommended by the **AWS Well-Architected Framework** to help architects and engineers design cloud systems that are secure, resilient, efficient, and sustainable.
+
+---
 
 # AWS Well-Architected Framework
 
-O AWS Well-Architected Framework é um conjunto de princípios, boas práticas e perguntas orientadoras criado pela Amazon Web Services para ajudar arquitetos e engenheiros de nuvem a projetar sistemas que sejam seguros, resilientes, eficientes e econômicos.
+The **AWS Well-Architected Framework** is a set of principles, best practices, and guiding questions created by Amazon Web Services to help cloud architects and engineers design systems that are secure, resilient, efficient, and cost-effective.
 
-**🌐 Objetivo**
+**🌐 Objective**
 
-- Fornecer uma estrutura de referência para avaliar e melhorar arquiteturas na nuvem.
+* Provide a reference structure for evaluating and improving cloud architectures.
+* Help companies identify risks and apply best practices.
+* Ensure that workloads are aligned with business objectives and technical requirements.
 
-- Ajudar empresas a identificar riscos e aplicar melhores práticas.
+**⚙️ The 6 Pillars of the Well-Architected Framework**
 
-- Garantir que workloads estejam alinhados com objetivos de negócio e requisitos técnicos.
+* **Operational Excellence:** Focus on running and monitoring systems effectively, with automation and continuous improvement.
+* **Security:** Protection of data, systems, and assets through identity controls, threat detection, and security automation.
+* **Reliability:** The system's ability to recover from failures and consistently meet user needs.
+* **Performance Efficiency:** Efficient use of computing resources and performance optimization according to demand.
+* **Cost Optimization:** Avoiding unnecessary spending and maximizing the value invested in the cloud.
+* **Sustainability:** Minimizing environmental impact, reducing idle resources, and adopting energy-efficient practices.
 
-**⚙️ Os 6 pilares do Well-Architected Framework**
+**📊 Benefits of Applying the Framework**
 
-- Excelência operacional:  
-Foco em executar e monitorar sistemas de forma eficaz, com automação e melhoria contínua.
-
-- Segurança:  
-Proteção de dados, sistemas e ativos por meio de controles de identidade, detecção de ameaças e automação de segurança.
-
-- Confiabilidade:  
-Capacidade de o sistema se recuperar de falhas e atender consistentemente às necessidades dos usuários.
-
-- Eficiência de desempenho:  
-Uso eficiente de recursos de computação e otimização de desempenho conforme a demanda.
-
-- Otimização de custos:  
-Evitar gastos desnecessários e maximizar o valor investido em nuvem.
-
-- Sustentabilidade:  
-Minimizar impacto ambiental, reduzir recursos ociosos e adotar práticas de eficiência energética.
-
-**📊 Benefícios de aplicar o Framework**
-
-Benefício | Impacto direto
--- | --
-Identificação de riscos | Descobrir pontos fracos na arquitetura
-Melhoria contínua | Ajustar workloads com base em boas práticas
-Alinhamento estratégico | Garantir que TI suporte objetivos de negócio
-Eficiência operacional | Reduzir custos e aumentar desempenho
-Resiliência | Garantir alta disponibilidade e recuperação rápida
-
-
-
-
-
-
-
-
+| Benefit | Direct Impact |
+| :--- | :--- |
+| **Risk Identification** | Discover weaknesses in the architecture |
+| **Continuous Improvement** | Adjust workloads based on best practices |
+| **Strategic Alignment** | Ensure IT supports business objectives |
+| **Operational Efficiency** | Reduce costs and increase performance |
+| **Resilience** | Ensure high availability and rapid recovery |
