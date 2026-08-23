@@ -36,6 +36,15 @@
 
 # 8. Other AWS Services
 
+## 8.1 Serviços de integração de aplicações
+## 8.2 Serviços de aplicações empresariais
+## 8.3 Serviços de capacitação de clientes da AWS
+## 8.4 Principais serviços e recursos de ferramentas do desenvolvedor
+## 8.5 Serviços de computação para usuários finais
+## 8.6 Serviços de frontend da AWS
+## 8.7 Serviços de IoT da AWS
+
+
 ---
 
 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
