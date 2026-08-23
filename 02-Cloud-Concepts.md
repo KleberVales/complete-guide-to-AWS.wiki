@@ -9,6 +9,11 @@
 
 # 3. Migration to the AWS Cloud 
 
+## 3.1 Beneficios de adotar a nuvem AWS
+## 3.2 Estratégias de migração para a nuvem AWS
+## 3.3 AWS Cloud Adoption Framework
+## 3.4 AWS Snowball
+
 # 4. Economic Aspects of the Cloud
 
 
