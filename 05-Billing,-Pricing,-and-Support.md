@@ -317,7 +317,7 @@ Na AWS, os modelos de preços de armazenamento variam conforme o serviço (ex.: 
 
 # 2. Cost Management 
 
-## Suporte e informações sobre cobrança
+## 2.1 Suporte e informações sobre cobrança
 
 ### Ferramentas de controle de custos da AWS
 
