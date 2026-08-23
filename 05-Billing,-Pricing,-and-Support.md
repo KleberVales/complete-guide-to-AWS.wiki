@@ -9,6 +9,10 @@
 
 # 3. Support and Technical Resources
 
+## 3.1 Recursos e documentação disponíveis nos sites oficiais da AWS 
+## 3.2 Planos do AWS Support
+## 3.3 Função da Rede de Parceiros da AWS, incluindo provedores independentes de software e integradores de sistemas
+
 ---
 
 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
@@ -583,7 +587,7 @@ A AWS oferece diferentes planos de suporte que vão desde opções gratuitas (at
 
 - Enterprise Support é o mais completo, com suporte proativo e TAM dedicado.
 
-## Função da Rede de Parceiros da AWS, incluindo provedores independentes de software e integradores de sistemas
+## 3.3 Função da Rede de Parceiros da AWS, incluindo provedores independentes de software e integradores de sistemas
 
 ### Funções principais
 
