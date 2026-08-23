@@ -1500,8 +1500,6 @@ QuickSight | BI e visualização | Dashboards e relatórios interativos
 
 # 8. Other AWS Services
 
-
-
 ## 8.1 Serviços de integração de aplicações
 
 Na AWS, os serviços Amazon EventBridge, Amazon SNS e Amazon SQS são fundamentais para integração de aplicações e construção de arquiteturas desacopladas, escaláveis e orientadas a eventos. Cada um tem um papel específico no fluxo de mensagens e eventos.
@@ -1549,7 +1547,6 @@ SQS | Fila de mensagens | Processamento assíncrono e desacoplamento de sistemas
 - SQS garante confiabilidade e desacoplamento no processamento.
 
 - Muitas vezes, eles são usados juntos: por exemplo, SNS publica mensagens → SQS recebe para processamento → EventBridge dispara eventos para automação.
-
 
 ## 8.2 Serviços de aplicações empresariais
 
