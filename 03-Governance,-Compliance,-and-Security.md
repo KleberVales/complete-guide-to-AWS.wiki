@@ -390,7 +390,7 @@ Na AWS (e em segurança da nuvem em geral), existem diferentes opções de cript
 
 # 3. Identity and Access Management (IAM) 
 
-## Conceito de IAM
+## 3.1 Conceito de IAM
 
 O Gerenciamento de Identidade e Acesso (IAM) na AWS é um dos pilares da segurança na nuvem. Ele permite controlar quem pode acessar quais recursos e o que pode ser feito dentro do ambiente AWS.
 
@@ -547,7 +547,7 @@ Na AWS, existem diversos métodos de autenticação que ajudam a proteger identi
    - Exemplo: login na AWS usando credenciais do Active Directory da empresa.
 
 
-## Importância de proteger a conta de usuário-raiz da AWS 
+## 3.2 Importância de proteger a conta de usuário-raiz da AWS 
 
 A conta de usuário-raiz da AWS é a mais poderosa dentro de um ambiente AWS, e por isso precisa de proteção máxima. Ela é criada automaticamente quando você abre sua conta e possui permissões irrestritas sobre todos os recursos e serviços.
 
@@ -666,7 +666,7 @@ O usuário-raiz da conta AWS é a identidade mais poderosa e, portanto, precisa 
 
    - Validar se não há chaves de acesso ativas associadas ao usuário-raiz.
 
-## Princípio de menor privilégio
+## 3.3 Princípio de menor privilégio
 
 O Princípio de Menor Privilégio (Least Privilege Principle) é um dos fundamentos da segurança da informação e da governança em ambientes de TI, especialmente na nuvem AWS.
 
