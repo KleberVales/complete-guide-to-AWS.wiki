@@ -16,6 +16,16 @@
 
 # 3. Advantages of the cloud: Elasticity, scalability, costs, etc. 
 
+## 3.1 Why Cloud Advantages Matter
+## 3.2 Scalability
+## 3.3 Elasticity
+## 3.4 High Availability and Fault Tolerance
+## 3.5 Cost Optimization
+## 3.6 Agility and Speed
+## 3.7 Global Reach
+## 3.8 Security at Scale
+## 3.9 Operational Efficiency
+
 # 4. Service models: IaaS, PaaS, SaaS
 
 ---
