@@ -12,6 +12,11 @@
 
 # 3. Identity and Access Management (IAM) 
 
+## 3.1 Conceito de IAM
+## 3.2 Importância de proteger a conta de usuário-raiz da AWS 
+## 3.3 Princípio de menor privilégio
+
+
 # 4. Security Components and Features
 
 ---
