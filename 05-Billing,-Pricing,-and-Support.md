@@ -1,5 +1,8 @@
 # 1. Pricing Models 
 
+## 1.1 Opções de compra de computação na AWS
+## 1.2 Opções e níveis de armazenamento
+
 # 2. Cost Management 
 
 # 3. Support and Technical Resources
