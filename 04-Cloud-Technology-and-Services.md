@@ -27,6 +27,8 @@
 
 # 6. Storage Services 
 
+## 6.1 Serviços de armazenamento da AWS 
+
 # 7. AI, Machine Learning Services and Analytics Services 
 
 # 8. Other AWS Services
