@@ -6,6 +6,10 @@
 
 # 2. Governance, Compliance, and Security 
 
+## 2.1 Conformidade 
+## 2.2 Governança 
+## 2.3 Segurança da nuvem 
+
 # 3. Identity and Access Management (IAM) 
 
 # 4. Security Components and Features
