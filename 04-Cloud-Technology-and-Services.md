@@ -31,6 +31,9 @@
 
 # 7. AI, Machine Learning Services and Analytics Services 
 
+## 7.1 Serviços de IA/de ML da AWS
+## 7.2 Serviços de analytics da AWS
+
 # 8. Other AWS Services
 
 ---
