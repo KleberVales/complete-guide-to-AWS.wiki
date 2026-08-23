@@ -16,6 +16,12 @@
 
 # 4. Economic Aspects of the Cloud
 
+## 4.1 Aspectos econômicos da nuvem
+## 4.2 Economia de custos da migração para a nuvem
+## 4.3 Função dos custos fixos em comparação com os custos variáveis
+## 4.4 Compreensão dos custos associados a ambientes on-premises 
+## 4.5 Compreensão das diferenças entre as estratégias de licenciamento
+## 4.6 Compreensão do conceito de dimensionamento correto 
 
 --- 
 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
