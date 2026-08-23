@@ -7,6 +7,11 @@
 
 # 2. AWS Global Infrastructure 
 
+## 2.1 Infraestrutura global da AWS
+## 2.2 Principais pontos da infraestrutura
+## 2.3 Alta disponibilidade
+## 2.4 Várias Regiões 
+
 # 3. Compute Services 
 
 # 4. Database Services 
