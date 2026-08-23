@@ -1,5 +1,10 @@
 # 1. AWS Deployment and Operation 
 
+## 1.1 O que é provisionamento e operação? 
+## 1.2 Maneiras de acessar os serviços da AWS
+## 1.3 Tipos de modelos de implantação na nuvem
+## 1.4 Operações únicas ou processos repetíveis
+
 # 2. AWS Global Infrastructure 
 
 # 3. Compute Services 
